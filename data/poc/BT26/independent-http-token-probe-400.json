@@ -1,0 +1,14 @@
+{
+  "transport": "http",
+  "endpoint": "https://api.jihuanshe.com/api/market/card-versions",
+  "page": 1,
+  "authenticated": true,
+  "checked_at": "2026-09-20T15:24:24.322075+00:00",
+  "http_status": 400,
+  "content_type": "text/plain; charset=utf-8",
+  "body_bytes": 26,
+  "body_sha256": "8582748a69cbf20f71ce1191e4d651758abb184051a3e97abd55b810694d5488",
+  "schema_match": false,
+  "failure": "HTTP",
+  "explanation": "HTTP 400; stopped without redirect or retry"
+}

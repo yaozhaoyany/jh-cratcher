@@ -1,0 +1,13 @@
+{
+  "name": "jh-cratcher",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "collect": "node scripts/collect-auto.mjs",
+    "wmpf:check": "node scripts/check-wmpf-update.mjs",
+    "test:bridge": "node --test tests/*.test.cjs tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@jh/wmpf-bridge": "file:vendor/wmpfdebugger"
+  }
+}

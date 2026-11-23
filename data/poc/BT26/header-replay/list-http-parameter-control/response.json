@@ -1,0 +1,5 @@
+{
+  "code": 200,
+  "error": "MARKET_PERMISSION_DENY",
+  "msg": "抱歉，无权限操作"
+}

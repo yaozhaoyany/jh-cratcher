@@ -1,0 +1,15 @@
+{
+  "source": "User-observed runtime decode; function source pasted with formatting damage",
+  "api_host": "https://api.jihuanshe.com",
+  "environment": "production",
+  "http_path": "/api/market/card-versions",
+  "http_method": "get",
+  "clock_offset_value": 1,
+  "decoded_strings": {
+    "425": "globalData", "426": "user_id", "427": "5gs", "428": "timedelay",
+    "430": "toUpperCase", "431": "parse", "432": "785", "436": "sha1",
+    "437": "Jj2", "438": "w58", "439": "toLowerCase", "443": "1PV"
+  },
+  "candidate_default_field_name": "veary",
+  "candidate_validated_against_runtime_output": false
+}

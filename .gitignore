@@ -1,0 +1,11 @@
+# 本地会话凭据及临时文件
+.env
+.env.*
+!.env.example
+secrets/
+*.log
+node_modules/
+.venv/
+__pycache__/
+runs/
+*.pyc

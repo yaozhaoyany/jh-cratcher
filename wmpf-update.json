@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "checkIntervalHours": 24,
+  "failureRetryMinutes": 5,
+  "requestTimeoutMs": 3000,
+  "autoStage": true,
+  "applyPolicy": "validated-local-only"
+}

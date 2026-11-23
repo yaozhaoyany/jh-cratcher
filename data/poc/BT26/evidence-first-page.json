@@ -1,0 +1,457 @@
+{
+    "errMsg": "cloud.callFunction:ok",
+    "result": {
+        "data": {
+            "current_page": 1,
+            "data": [
+                {
+                    "card_id": 500608,
+                    "name_cn": "比高兽",
+                    "name_origin": "比高兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "比高兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "比高兽"
+                        }
+                    ],
+                    "card_version_id": 502606,
+                    "number": "BT26-001",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "C",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/202608287e5673448d25656f8de47b2e2793a652.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": null,
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "0.50"
+                },
+                {
+                    "card_id": 500569,
+                    "name_cn": "花蕾兽",
+                    "name_origin": "花蕾兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "花蕾兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "花蕾兽"
+                        }
+                    ],
+                    "card_version_id": 502542,
+                    "number": "BT26-002",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "C",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/2026082865137a97e38d502da57e63ba74bd39f5.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": null,
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "0.51"
+                },
+                {
+                    "card_id": 500610,
+                    "name_cn": "弹力兽",
+                    "name_origin": "弹力兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "弹力兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "弹力兽"
+                        }
+                    ],
+                    "card_version_id": 502607,
+                    "number": "BT26-003",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "C",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260828bb6de721375946be878022e7a6e67a22.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": null,
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "0.50"
+                },
+                {
+                    "card_id": 500568,
+                    "name_cn": "柏古兽",
+                    "name_origin": "柏古兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "柏古兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "柏古兽"
+                        }
+                    ],
+                    "card_version_id": 502543,
+                    "number": "BT26-004",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "C",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/2026082878572dfcc6dc0405b9cbc7967f86a5ec.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": null,
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "0.50"
+                },
+                {
+                    "card_id": 500609,
+                    "name_cn": "皮那兽",
+                    "name_origin": "皮那兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "皮那兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "皮那兽"
+                        }
+                    ],
+                    "card_version_id": 502608,
+                    "number": "BT26-005",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "C",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260828792864a63440a4cd1d67ac452d4213fe.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": null,
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "0.52"
+                },
+                {
+                    "card_id": 500570,
+                    "name_cn": "显示兽",
+                    "name_origin": "显示兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "显示兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "显示兽"
+                        }
+                    ],
+                    "card_version_id": 502540,
+                    "number": "BT26-006",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "C",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260828ac4ce3db4103aeb4c3d8bd6fdaf6c94e.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": "10.0",
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "0.51"
+                },
+                {
+                    "card_id": 500607,
+                    "name_cn": "轻扫兽",
+                    "name_origin": "轻扫兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "轻扫兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "轻扫兽"
+                        }
+                    ],
+                    "card_version_id": 502593,
+                    "number": "BT26-007",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "C",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/2026082879dda20deff7521aef08e90e3887941c.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": null,
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "0.50"
+                },
+                {
+                    "card_id": 500566,
+                    "name_cn": "剑道兽",
+                    "name_origin": "剑道兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "剑道兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "剑道兽"
+                        }
+                    ],
+                    "card_version_id": 502534,
+                    "number": "BT26-008",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "C",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/202608288584d50e675795c79c723e88351e1f4a.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": null,
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "0.51"
+                },
+                {
+                    "card_id": 500576,
+                    "name_cn": "雏鸡兽",
+                    "name_origin": "雏鸡兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "雏鸡兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "雏鸡兽"
+                        }
+                    ],
+                    "card_version_id": 502520,
+                    "number": "BT26-009",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "C(特典)",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260828cce77b508c417532acb55fdb086a7c5f.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": null,
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "1.25"
+                },
+                {
+                    "card_id": 500576,
+                    "name_cn": "雏鸡兽",
+                    "name_origin": "雏鸡兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "雏鸡兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "雏鸡兽"
+                        }
+                    ],
+                    "card_version_id": 502592,
+                    "number": "BT26-009",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "C",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260828ac052ce2677fe9d429cad8c678c4a795.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": null,
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "0.51"
+                },
+                {
+                    "card_id": 500538,
+                    "name_cn": "角色扮演兽",
+                    "name_origin": "角色扮演兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "角色扮演兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "角色扮演兽"
+                        }
+                    ],
+                    "card_version_id": 502602,
+                    "number": "BT26-010",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "C",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260828ba7c4051049c3681dc02c4dffccd3cda.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": null,
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "0.51"
+                },
+                {
+                    "card_id": 500581,
+                    "name_cn": "无赖兽",
+                    "name_origin": "无赖兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "无赖兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "无赖兽"
+                        }
+                    ],
+                    "card_version_id": 502506,
+                    "number": "BT26-011",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "U",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/2026082810143f9f20e4c3f23580f60fd31daca5.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": null,
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "0.59"
+                },
+                {
+                    "card_id": 500557,
+                    "name_cn": "招财猫兽",
+                    "name_origin": "招财猫兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "招财猫兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "招财猫兽"
+                        }
+                    ],
+                    "card_version_id": 502536,
+                    "number": "BT26-012",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "C",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260828f7f8264c69d73fa32a5252fc1e57b621.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": null,
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "0.52"
+                },
+                {
+                    "card_id": 500589,
+                    "name_cn": "武士兽",
+                    "name_origin": "武士兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "武士兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "武士兽"
+                        }
+                    ],
+                    "card_version_id": 502535,
+                    "number": "BT26-013",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "C",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/2026082845b3891e820bc2b0d227b14f26f75fa6.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": null,
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "0.51"
+                },
+                {
+                    "card_id": 500555,
+                    "name_cn": "不倒翁兽",
+                    "name_origin": "不倒翁兽",
+                    "card_names": [
+                        {
+                            "name_key": null,
+                            "name_value": "不倒翁兽"
+                        },
+                        {
+                            "name_key": null,
+                            "name_value": "不倒翁兽"
+                        }
+                    ],
+                    "card_version_id": 502571,
+                    "number": "BT26-014",
+                    "number_alias": "BT26",
+                    "alpha": null,
+                    "rarity": "R",
+                    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260828174e09fd6e2370447034dcd71109d619.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+                    "grade": null,
+                    "language": null,
+                    "language_text": "简",
+                    "card_object_type": "card",
+                    "product_desc": "",
+                    "min_price": "0.50",
+                    "avg_price": "0.76"
+                }
+            ],
+            "from": 1,
+            "last_page": 10,
+            "next_page_url": "http://api.jihuanshe.com/api/market/card-versions?page=2",
+            "path": "http://api.jihuanshe.com/api/market/card-versions",
+            "per_page": 15,
+            "prev_page_url": null,
+            "to": 15,
+            "total": 136
+        },
+        "headers": {
+            "server": "nginx",
+            "date": "Sun, 20 Sep 2026 13:56:16 GMT",
+            "content-type": "application/json",
+            "content-length": "9332",
+            "connection": "close",
+            "vary": "Accept-Encoding, Accept-Encoding, Accept-Encoding, Accept-Encoding, Accept-Encoding",
+            "rarities_count": "[{\"rarity\":\"UR\",\"count\":3},{\"rarity\":\"C(\\u7279\\u5178)\",\"count\":3},{\"rarity\":\"U(\\u7279\\u5178)\",\"count\":1},{\"rarity\":\"R(\\u7279\\u5178)\",\"count\":2},{\"rarity\":\"R(\\u5f02\\u753b)\",\"count\":3},{\"rarity\":\"SR(\\u5f02\\u753b)\",\"count\":12},{\"rarity\":\"SEC(\\u5f02\\u753b)\",\"count\":4},{\"rarity\":\"SR(SP)\",\"count\":1},{\"rarity\":\"SEC\",\"count\":2},{\"rarity\":\"SR\",\"count\":12},{\"rarity\":\"R\",\"count\":21},{\"rarity\":\"U\",\"count\":26},{\"rarity\":\"C\",\"count\":40},{\"rarity\":\"UR(SP)\",\"count\":3},{\"rarity\":\"UR(\\u5f02\\u753b)\",\"count\":3}]",
+            "banner_image": "http://aliyun-oss-jihuanshe.jihuanshe.com/",
+            "pack": "{\"id\":100027,\"name_cn\":\"TIMELESS BONDS\",\"name_origin\":\"TIMELESS BONDS\",\"number\":\"BT-26\",\"image_url\":\"https:\\/\\/jihuanshe-r2-imagex.jihuanshe.com\\/dgm\\/packs\\/images\\/20260226-183830-.jpg\",\"grade\":\"6.6\",\"released_at\":\"2026-08-29\"}",
+            "cache-control": "no-cache, private",
+            "access-control-allow-origin": "*",
+            "access-control-allow-methods": "GET,POST,PUT,DELETE",
+            "access-control-allow-headers": "DNT,X-Mx-ReqToken,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization,client-agent,Client-Agent",
+            "x-encrypted": "0",
+            "x-request-id": "907b7f354afe22925ca9188d226e1308",
+            "server-timing": "inner; dur=109"
+        }
+    },
+    "requestID": "4d4eea8b-6bc3-4622-b114-d57dfe0a1d80"
+}

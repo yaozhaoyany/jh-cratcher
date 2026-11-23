@@ -1,0 +1,1 @@
+function u(e,t,r){t.then((t=>(0,a.t)({name:e,args:r,success:!0,res:t})),(t=>{t._complete_hook?(0,a.Hn)({name:e,args:r,errMsg:t.message,res:t[o]||{}}):(0,a.t)({name:e,args:r,success:!1,errMsg:t.message,res:t[o]||{}})}))}

@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-09-21T00:18:55.547394+00:00",
+  "url": "https://api.jihuanshe.com/api/market/card-versions",
+  "params": {
+    "packId": 100027,
+    "page": 1,
+    "sorting_price_type": "product",
+    "game_key": "dgm",
+    "game_sub_key": "sc",
+    "t": 1789949934,
+    "veary": "607042a64350f3998bec444f17556fe9aa20aa3e"
+  },
+  "authorization_sent": true,
+  "request_note": "Controlled experiment: user-captured attributes headers applied to previously tested card-versions URL and cloud business parameters; not a captured successful list request. Candidate default helper fields added; not yet validated against runtime output.",
+  "http_status": 200,
+  "content_type": "application/json",
+  "content_encoding": "gzip",
+  "decoded_bytes": 102,
+  "json_type": "dict",
+  "json_keys": [
+    "code",
+    "error",
+    "msg"
+  ],
+  "error": "MARKET_PERMISSION_DENY",
+  "msg": "抱歉，无权限操作",
+  "code": "200",
+  "data_type": "NoneType"
+}

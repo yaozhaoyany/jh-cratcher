@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-09-20T21:46:47.708286+00:00",
+  "url": "https://api.jihuanshe.com/api/market/attributes",
+  "params": {
+    "game_key": "dgm",
+    "language": "sc",
+    "type": "card_versions",
+    "pack_id": 100027
+  },
+  "authorization_sent": false,
+  "request_note": "User-captured request. Authorization omitted; supplied locally. br removed from encoding negotiation because this Python runtime has no Brotli module; GET/header transport framing may differ from original client.",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "content_encoding": "",
+  "decoded_bytes": 2,
+  "json_type": "list",
+  "array_length": 0
+}

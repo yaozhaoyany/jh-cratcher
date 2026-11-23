@@ -1,0 +1,1115 @@
+{
+  "complete": true,
+  "pack": {
+    "id": 100027,
+    "name_cn": "TIMELESS BONDS",
+    "name_origin": "TIMELESS BONDS",
+    "number": "BT-26",
+    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/packs/images/20260226-183830-.jpg",
+    "grade": "6.6",
+    "released_at": "2026-08-29"
+  },
+  "expected_total": 136,
+  "pages": [
+    {
+      "page": 1,
+      "count": 15
+    },
+    {
+      "page": 2,
+      "count": 15
+    },
+    {
+      "page": 3,
+      "count": 15
+    },
+    {
+      "page": 4,
+      "count": 15
+    },
+    {
+      "page": 5,
+      "count": 15
+    },
+    {
+      "page": 6,
+      "count": 15
+    },
+    {
+      "page": 7,
+      "count": 15
+    },
+    {
+      "page": 8,
+      "count": 15
+    },
+    {
+      "page": 9,
+      "count": 15
+    },
+    {
+      "page": 10,
+      "count": 1
+    }
+  ],
+  "cards": [
+    {
+      "card_id": 500608,
+      "card_version_id": 502606,
+      "number": "BT26-001",
+      "name": "比高兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500569,
+      "card_version_id": 502542,
+      "number": "BT26-002",
+      "name": "花蕾兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500610,
+      "card_version_id": 502607,
+      "number": "BT26-003",
+      "name": "弹力兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500568,
+      "card_version_id": 502543,
+      "number": "BT26-004",
+      "name": "柏古兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500609,
+      "card_version_id": 502608,
+      "number": "BT26-005",
+      "name": "皮那兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500570,
+      "card_version_id": 502540,
+      "number": "BT26-006",
+      "name": "显示兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500607,
+      "card_version_id": 502593,
+      "number": "BT26-007",
+      "name": "轻扫兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500566,
+      "card_version_id": 502534,
+      "number": "BT26-008",
+      "name": "剑道兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500576,
+      "card_version_id": 502520,
+      "number": "BT26-009",
+      "name": "雏鸡兽",
+      "rarity": "C(特典)"
+    },
+    {
+      "card_id": 500576,
+      "card_version_id": 502592,
+      "number": "BT26-009",
+      "name": "雏鸡兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500538,
+      "card_version_id": 502602,
+      "number": "BT26-010",
+      "name": "角色扮演兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500581,
+      "card_version_id": 502506,
+      "number": "BT26-011",
+      "name": "无赖兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500557,
+      "card_version_id": 502536,
+      "number": "BT26-012",
+      "name": "招财猫兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500589,
+      "card_version_id": 502535,
+      "number": "BT26-013",
+      "name": "武士兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500555,
+      "card_version_id": 502571,
+      "number": "BT26-014",
+      "name": "不倒翁兽",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500602,
+      "card_version_id": 502517,
+      "number": "BT26-015",
+      "name": "武天兽",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500536,
+      "card_version_id": 502524,
+      "number": "BT26-016",
+      "name": "时空兽：神圣形态",
+      "rarity": "SR"
+    },
+    {
+      "card_id": 500536,
+      "card_version_id": 502577,
+      "number": "BT26-016",
+      "name": "时空兽：神圣形态",
+      "rarity": "SR(异画)"
+    },
+    {
+      "card_id": 500603,
+      "card_version_id": 502598,
+      "number": "BT26-017",
+      "name": "斩伐兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500541,
+      "card_version_id": 502527,
+      "number": "BT26-018",
+      "name": "珊瑚兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500577,
+      "card_version_id": 502576,
+      "number": "BT26-019",
+      "name": "邮件兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500540,
+      "card_version_id": 502500,
+      "number": "BT26-020",
+      "name": "贝壳鼻涕兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500579,
+      "card_version_id": 502568,
+      "number": "BT26-021",
+      "name": "怪蛙兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500551,
+      "card_version_id": 502504,
+      "number": "BT26-022",
+      "name": "冰巫师兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500592,
+      "card_version_id": 502581,
+      "number": "BT26-023",
+      "name": "毛人兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500529,
+      "card_version_id": 502502,
+      "number": "BT26-024",
+      "name": "汀克兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500593,
+      "card_version_id": 502596,
+      "number": "BT26-025",
+      "name": "幼狮兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500565,
+      "card_version_id": 502531,
+      "number": "BT26-026",
+      "name": "空牙兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500584,
+      "card_version_id": 502585,
+      "number": "BT26-027",
+      "name": "彼得兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500530,
+      "card_version_id": 502521,
+      "number": "BT26-028",
+      "name": "医生兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500572,
+      "card_version_id": 502492,
+      "number": "BT26-029",
+      "name": "埃癸奥都斯兽：圣",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500572,
+      "card_version_id": 502574,
+      "number": "BT26-029",
+      "name": "埃癸奥都斯兽：圣",
+      "rarity": "R(特典)"
+    },
+    {
+      "card_id": 500549,
+      "card_version_id": 502599,
+      "number": "BT26-030",
+      "name": "南瓜兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500547,
+      "card_version_id": 502526,
+      "number": "BT26-031",
+      "name": "丛雨兽",
+      "rarity": "SR"
+    },
+    {
+      "card_id": 500547,
+      "card_version_id": 502555,
+      "number": "BT26-031",
+      "name": "丛雨兽",
+      "rarity": "SR(异画)"
+    },
+    {
+      "card_id": 500539,
+      "card_version_id": 502497,
+      "number": "BT26-032",
+      "name": "刻瑞斯兽",
+      "rarity": "SR"
+    },
+    {
+      "card_id": 500539,
+      "card_version_id": 502580,
+      "number": "BT26-032",
+      "name": "刻瑞斯兽",
+      "rarity": "SR(异画)"
+    },
+    {
+      "card_id": 500513,
+      "card_version_id": 502496,
+      "number": "BT26-033",
+      "name": "朱庇特兽",
+      "rarity": "SR(异画)"
+    },
+    {
+      "card_id": 500513,
+      "card_version_id": 502498,
+      "number": "BT26-033",
+      "name": "朱庇特兽",
+      "rarity": "SR(SP)"
+    },
+    {
+      "card_id": 500513,
+      "card_version_id": 502556,
+      "number": "BT26-033",
+      "name": "朱庇特兽",
+      "rarity": "SR"
+    },
+    {
+      "card_id": 500534,
+      "card_version_id": 502586,
+      "number": "BT26-034",
+      "name": "巴鲁兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500588,
+      "card_version_id": 502519,
+      "number": "BT26-035",
+      "name": "闪蝶兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500543,
+      "card_version_id": 502564,
+      "number": "BT26-036",
+      "name": "拉拉兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500580,
+      "card_version_id": 502523,
+      "number": "BT26-037",
+      "name": "气象龙兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500544,
+      "card_version_id": 502604,
+      "number": "BT26-038",
+      "name": "古加兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500599,
+      "card_version_id": 502501,
+      "number": "BT26-039",
+      "name": "向日葵兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500552,
+      "card_version_id": 502573,
+      "number": "BT26-040",
+      "name": "钻头鼹鼠兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500606,
+      "card_version_id": 502507,
+      "number": "BT26-041",
+      "name": "胡蝶兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500546,
+      "card_version_id": 502600,
+      "number": "BT26-042",
+      "name": "大古加兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500587,
+      "card_version_id": 502515,
+      "number": "BT26-043",
+      "name": "妖精兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500520,
+      "card_version_id": 502566,
+      "number": "BT26-044",
+      "name": "丁香兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500604,
+      "card_version_id": 502494,
+      "number": "BT26-045",
+      "name": "巨大古加兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500563,
+      "card_version_id": 502583,
+      "number": "BT26-046",
+      "name": "狮鹫兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500594,
+      "card_version_id": 502513,
+      "number": "BT26-047",
+      "name": "暴君比多兽",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500522,
+      "card_version_id": 502572,
+      "number": "BT26-048",
+      "name": "花卉领主兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500586,
+      "card_version_id": 502514,
+      "number": "BT26-049",
+      "name": "蔷薇兽",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500509,
+      "card_version_id": 502480,
+      "number": "BT26-050",
+      "name": "蔷薇兽：爆裂形态",
+      "rarity": "UR(异画)"
+    },
+    {
+      "card_id": 500509,
+      "card_version_id": 502582,
+      "number": "BT26-050",
+      "name": "蔷薇兽：爆裂形态",
+      "rarity": "UR(SP)"
+    },
+    {
+      "card_id": 500509,
+      "card_version_id": 502590,
+      "number": "BT26-050",
+      "name": "蔷薇兽：爆裂形态",
+      "rarity": "UR"
+    },
+    {
+      "card_id": 500573,
+      "card_version_id": 502522,
+      "number": "BT26-051",
+      "name": "垃圾兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500525,
+      "card_version_id": 502532,
+      "number": "BT26-052",
+      "name": "小熊猫兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500525,
+      "card_version_id": 502597,
+      "number": "BT26-052",
+      "name": "小熊猫兽",
+      "rarity": "C(特典)"
+    },
+    {
+      "card_id": 500605,
+      "card_version_id": 502569,
+      "number": "BT26-053",
+      "name": "武装獾兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500542,
+      "card_version_id": 502511,
+      "number": "BT26-054",
+      "name": "机械人兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500598,
+      "card_version_id": 502594,
+      "number": "BT26-055",
+      "name": "机雷兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500562,
+      "card_version_id": 502537,
+      "number": "BT26-056",
+      "name": "刻耳柏洛兽：狼人形态",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500574,
+      "card_version_id": 502505,
+      "number": "BT26-057",
+      "name": "熊狸兽",
+      "rarity": "SR"
+    },
+    {
+      "card_id": 500574,
+      "card_version_id": 502553,
+      "number": "BT26-057",
+      "name": "熊狸兽",
+      "rarity": "SR(异画)"
+    },
+    {
+      "card_id": 500535,
+      "card_version_id": 502595,
+      "number": "BT26-058",
+      "name": "高等机械人兽",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500516,
+      "card_version_id": 502481,
+      "number": "BT26-059",
+      "name": "普路托兽",
+      "rarity": "UR(异画)"
+    },
+    {
+      "card_id": 500516,
+      "card_version_id": 502533,
+      "number": "BT26-059",
+      "name": "普路托兽",
+      "rarity": "UR"
+    },
+    {
+      "card_id": 500516,
+      "card_version_id": 502587,
+      "number": "BT26-059",
+      "name": "普路托兽",
+      "rarity": "UR(SP)"
+    },
+    {
+      "card_id": 500515,
+      "card_version_id": 502539,
+      "number": "BT26-060",
+      "name": "时空兽：毁灭形态",
+      "rarity": "UR"
+    },
+    {
+      "card_id": 500515,
+      "card_version_id": 502567,
+      "number": "BT26-060",
+      "name": "时空兽：毁灭形态",
+      "rarity": "UR(异画)"
+    },
+    {
+      "card_id": 500515,
+      "card_version_id": 502579,
+      "number": "BT26-060",
+      "name": "时空兽：毁灭形态",
+      "rarity": "UR(SP)"
+    },
+    {
+      "card_id": 500518,
+      "card_version_id": 502510,
+      "number": "BT26-061",
+      "name": "兜帽蝠兽",
+      "rarity": "C(特典)"
+    },
+    {
+      "card_id": 500518,
+      "card_version_id": 502557,
+      "number": "BT26-061",
+      "name": "兜帽蝠兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500564,
+      "card_version_id": 502490,
+      "number": "BT26-062",
+      "name": "幽灵兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500600,
+      "card_version_id": 502578,
+      "number": "BT26-063",
+      "name": "预言兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500556,
+      "card_version_id": 502479,
+      "number": "BT26-064",
+      "name": "小恶魔兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500556,
+      "card_version_id": 502562,
+      "number": "BT26-064",
+      "name": "小恶魔兽",
+      "rarity": "U(特典)"
+    },
+    {
+      "card_id": 500596,
+      "card_version_id": 502495,
+      "number": "BT26-065",
+      "name": "猎鹰兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500548,
+      "card_version_id": 502554,
+      "number": "BT26-066",
+      "name": "小狗兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500591,
+      "card_version_id": 502529,
+      "number": "BT26-067",
+      "name": "巫师兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500528,
+      "card_version_id": 502603,
+      "number": "BT26-068",
+      "name": "恶魔兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500582,
+      "card_version_id": 502488,
+      "number": "BT26-069",
+      "name": "杜宾犬兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500524,
+      "card_version_id": 502552,
+      "number": "BT26-070",
+      "name": "夜蝠兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500597,
+      "card_version_id": 502499,
+      "number": "BT26-071",
+      "name": "火焰蜥蜴兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500545,
+      "card_version_id": 502589,
+      "number": "BT26-072",
+      "name": "啄木鸟兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500521,
+      "card_version_id": 502489,
+      "number": "BT26-073",
+      "name": "埃癸奥都斯兽：暗",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500521,
+      "card_version_id": 502563,
+      "number": "BT26-073",
+      "name": "埃癸奥都斯兽：暗",
+      "rarity": "R(特典)"
+    },
+    {
+      "card_id": 500523,
+      "card_version_id": 502487,
+      "number": "BT26-074",
+      "name": "刻耳柏洛兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500571,
+      "card_version_id": 502525,
+      "number": "BT26-075",
+      "name": "天灾蝠兽",
+      "rarity": "SR"
+    },
+    {
+      "card_id": 500571,
+      "card_version_id": 502570,
+      "number": "BT26-075",
+      "name": "天灾蝠兽",
+      "rarity": "SR(异画)"
+    },
+    {
+      "card_id": 500531,
+      "card_version_id": 502605,
+      "number": "BT26-076",
+      "name": "八咫乌兽",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500575,
+      "card_version_id": 502508,
+      "number": "BT26-077",
+      "name": "炼狱兽",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500567,
+      "card_version_id": 502588,
+      "number": "BT26-078",
+      "name": "智天使兽",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500558,
+      "card_version_id": 502512,
+      "number": "BT26-079",
+      "name": "僵尸普路托兽",
+      "rarity": "SR(异画)"
+    },
+    {
+      "card_id": 500558,
+      "card_version_id": 502591,
+      "number": "BT26-079",
+      "name": "僵尸普路托兽",
+      "rarity": "SR"
+    },
+    {
+      "card_id": 500519,
+      "card_version_id": 502503,
+      "number": "BT26-080",
+      "name": "巴克科斯兽",
+      "rarity": "SR(异画)"
+    },
+    {
+      "card_id": 500519,
+      "card_version_id": 502558,
+      "number": "BT26-080",
+      "name": "巴克科斯兽",
+      "rarity": "SR"
+    },
+    {
+      "card_id": 500511,
+      "card_version_id": 502478,
+      "number": "BT26-081",
+      "name": "梅尔瓦兽",
+      "rarity": "SR"
+    },
+    {
+      "card_id": 500511,
+      "card_version_id": 502548,
+      "number": "BT26-081",
+      "name": "梅尔瓦兽",
+      "rarity": "SR(异画)"
+    },
+    {
+      "card_id": 500550,
+      "card_version_id": 502484,
+      "number": "BT26-082",
+      "name": "渡鸦兽",
+      "rarity": "SR"
+    },
+    {
+      "card_id": 500550,
+      "card_version_id": 502575,
+      "number": "BT26-082",
+      "name": "渡鸦兽",
+      "rarity": "SR(异画)"
+    },
+    {
+      "card_id": 500553,
+      "card_version_id": 502516,
+      "number": "BT26-083",
+      "name": "朱诺兽：癔病形态",
+      "rarity": "SR"
+    },
+    {
+      "card_id": 500553,
+      "card_version_id": 502550,
+      "number": "BT26-083",
+      "name": "朱诺兽：癔病形态",
+      "rarity": "SR(异画)"
+    },
+    {
+      "card_id": 500527,
+      "card_version_id": 502528,
+      "number": "BT26-084",
+      "name": "复制粘贴兽",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500508,
+      "card_version_id": 502473,
+      "number": "BT26-085",
+      "name": "巨神兵器",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500561,
+      "card_version_id": 502486,
+      "number": "BT26-086",
+      "name": "但丁兽",
+      "rarity": "SR"
+    },
+    {
+      "card_id": 500561,
+      "card_version_id": 502560,
+      "number": "BT26-086",
+      "name": "但丁兽",
+      "rarity": "SR(异画)"
+    },
+    {
+      "card_id": 500585,
+      "card_version_id": 502546,
+      "number": "BT26-087",
+      "name": "久我橙矢",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500517,
+      "card_version_id": 502491,
+      "number": "BT26-088",
+      "name": "鹭坂弘子",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500583,
+      "card_version_id": 502601,
+      "number": "BT26-089",
+      "name": "泽城响",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500514,
+      "card_version_id": 502518,
+      "number": "BT26-090",
+      "name": "结城卡娜",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500514,
+      "card_version_id": 502559,
+      "number": "BT26-090",
+      "name": "结城卡娜",
+      "rarity": "R(异画)"
+    },
+    {
+      "card_id": 500590,
+      "card_version_id": 502482,
+      "number": "BT26-091",
+      "name": "藤枝淑乃",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500559,
+      "card_version_id": 502561,
+      "number": "BT26-092",
+      "name": "黑井翔太",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500510,
+      "card_version_id": 502493,
+      "number": "BT26-093",
+      "name": "咲夜蕾娜",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500510,
+      "card_version_id": 502551,
+      "number": "BT26-093",
+      "name": "咲夜蕾娜",
+      "rarity": "R(异画)"
+    },
+    {
+      "card_id": 500554,
+      "card_version_id": 502538,
+      "number": "BT26-094",
+      "name": "郁人",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500537,
+      "card_version_id": 502477,
+      "number": "BT26-095",
+      "name": "久远寺真",
+      "rarity": "R(异画)"
+    },
+    {
+      "card_id": 500537,
+      "card_version_id": 502584,
+      "number": "BT26-095",
+      "name": "久远寺真",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500526,
+      "card_version_id": 502565,
+      "number": "BT26-096",
+      "name": "御园公介",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500595,
+      "card_version_id": 502509,
+      "number": "BT26-097",
+      "name": "雷霆的觉醒",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500533,
+      "card_version_id": 502549,
+      "number": "BT26-098",
+      "name": "荆棘的女王",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500601,
+      "card_version_id": 502530,
+      "number": "BT26-099",
+      "name": "训练手册",
+      "rarity": "U"
+    },
+    {
+      "card_id": 500560,
+      "card_version_id": 502544,
+      "number": "BT26-100",
+      "name": "暗黑领域",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500578,
+      "card_version_id": 502483,
+      "number": "BT26-101",
+      "name": "十字技艺",
+      "rarity": "R"
+    },
+    {
+      "card_id": 500532,
+      "card_version_id": 502547,
+      "number": "BT26-102",
+      "name": "七代码PAD",
+      "rarity": "C"
+    },
+    {
+      "card_id": 500512,
+      "card_version_id": 502476,
+      "number": "BT26-103",
+      "name": "朱庇特兽：雷霆形态",
+      "rarity": "SEC"
+    },
+    {
+      "card_id": 500512,
+      "card_version_id": 502541,
+      "number": "BT26-103",
+      "name": "朱庇特兽：雷霆形态",
+      "rarity": "SEC(异画)"
+    },
+    {
+      "card_id": 500512,
+      "card_version_id": 502545,
+      "number": "BT26-103(★★)",
+      "name": "朱庇特兽：雷霆形态",
+      "rarity": "SEC(异画)"
+    },
+    {
+      "card_id": 500507,
+      "card_version_id": 502474,
+      "number": "BT26-104",
+      "name": "昆仑",
+      "rarity": "SEC"
+    },
+    {
+      "card_id": 500507,
+      "card_version_id": 502475,
+      "number": "BT26-104",
+      "name": "昆仑",
+      "rarity": "SEC(异画)"
+    },
+    {
+      "card_id": 500507,
+      "card_version_id": 502485,
+      "number": "BT26-104(★★)",
+      "name": "昆仑",
+      "rarity": "SEC(异画)"
+    }
+  ],
+  "card_ids": [
+    500608,
+    500569,
+    500610,
+    500568,
+    500609,
+    500570,
+    500607,
+    500566,
+    500576,
+    500538,
+    500581,
+    500557,
+    500589,
+    500555,
+    500602,
+    500536,
+    500603,
+    500541,
+    500577,
+    500540,
+    500579,
+    500551,
+    500592,
+    500529,
+    500593,
+    500565,
+    500584,
+    500530,
+    500572,
+    500549,
+    500547,
+    500539,
+    500513,
+    500534,
+    500588,
+    500543,
+    500580,
+    500544,
+    500599,
+    500552,
+    500606,
+    500546,
+    500587,
+    500520,
+    500604,
+    500563,
+    500594,
+    500522,
+    500586,
+    500509,
+    500573,
+    500525,
+    500605,
+    500542,
+    500598,
+    500562,
+    500574,
+    500535,
+    500516,
+    500515,
+    500518,
+    500564,
+    500600,
+    500556,
+    500596,
+    500548,
+    500591,
+    500528,
+    500582,
+    500524,
+    500597,
+    500545,
+    500521,
+    500523,
+    500571,
+    500531,
+    500575,
+    500567,
+    500558,
+    500519,
+    500511,
+    500550,
+    500553,
+    500527,
+    500508,
+    500561,
+    500585,
+    500517,
+    500583,
+    500514,
+    500590,
+    500559,
+    500510,
+    500554,
+    500537,
+    500526,
+    500595,
+    500533,
+    500601,
+    500560,
+    500578,
+    500532,
+    500512,
+    500507
+  ]
+}

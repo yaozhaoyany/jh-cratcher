@@ -1,0 +1,26 @@
+{
+  "method": "GET",
+  "url": "https://api.jihuanshe.com/api/market/card-versions",
+  "params": {
+    "packId": 100027,
+    "page": 1,
+    "sorting_price_type": "product",
+    "game_key": "dgm",
+    "game_sub_key": "sc"
+  },
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept-Language": "zh-CN,zh;q=0.9",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json",
+    "Host": "api.jihuanshe.com",
+    "Referer": "https://servicewechat.com/wx64479c83c7630409/172/page-frame.html",
+    "Sec-Fetch-Dest": "empty",
+    "Sec-Fetch-Mode": "cors",
+    "Sec-Fetch-Site": "cross-site",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36 MicroMessenger/7.0.20.1781(0x6700143B) NetType/WIFI MiniProgramEnv/Windows WindowsWechat/WMPF WindowsWechat(0x63090a13) UnifiedPCWindowsWechat(0xf2541d41) XWEB/25560",
+    "xweb_xhr": "1"
+  },
+  "note": "Controlled experiment: user-captured attributes headers applied to previously tested card-versions URL and cloud business parameters; not a captured successful list request."
+}

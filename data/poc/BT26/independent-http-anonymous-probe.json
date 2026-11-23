@@ -1,0 +1,21 @@
+{
+  "transport": "http",
+  "endpoint": "https://api.jihuanshe.com/api/market/card-versions",
+  "page": 1,
+  "authenticated": false,
+  "checked_at": "2026-09-20T15:13:34.085833+00:00",
+  "http_status": 200,
+  "content_type": "application/json",
+  "body_bytes": 102,
+  "body_sha256": "82f2875388d6a5c8f0c5ebc204001231a552d768d93ad4fa7279422718cc83bf",
+  "json_keys": [
+    "code",
+    "error",
+    "msg"
+  ],
+  "business_code": 200,
+  "business_error": "MARKET_PERMISSION_DENY",
+  "schema_match": false,
+  "failure": "BUSINESS",
+  "explanation": "Server returned MARKET_PERMISSION_DENY"
+}
