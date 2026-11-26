@@ -1,0 +1,549 @@
+{
+  "source": "runs/category-observer-1795651323308.json",
+  "source_kind": "miniapp cached game_configs observed at runtime",
+  "observed_at": "2026-11-26T00:02:03.308Z",
+  "game_count": 52,
+  "mapping_count": 79,
+  "games": [
+    {
+      "game_key": "ygo",
+      "game_sub_key": "ocg",
+      "language": "日文",
+      "name": "游戏王 日文",
+      "game_name": "游戏王"
+    },
+    {
+      "game_key": "ygo",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "游戏王 简中",
+      "game_name": "游戏王"
+    },
+    {
+      "game_key": "ygo",
+      "game_sub_key": "tcg",
+      "language": "英文",
+      "name": "游戏王 英文",
+      "game_name": "游戏王"
+    },
+    {
+      "game_key": "tcgsupply",
+      "game_sub_key": "default",
+      "name": "周边",
+      "game_name": "周边"
+    },
+    {
+      "game_key": "pkm",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "宝可梦 简中",
+      "game_name": "宝可梦"
+    },
+    {
+      "game_key": "pkm",
+      "game_sub_key": "jp",
+      "language": "日文",
+      "name": "宝可梦 日文",
+      "game_name": "宝可梦"
+    },
+    {
+      "game_key": "pkm",
+      "game_sub_key": "en",
+      "language": "英文",
+      "name": "宝可梦 英文",
+      "game_name": "宝可梦"
+    },
+    {
+      "game_key": "lol",
+      "game_sub_key": "default",
+      "language": "简中",
+      "name": "符文战场 简中",
+      "game_name": "符文战场"
+    },
+    {
+      "game_key": "op",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "航海王 简中",
+      "game_name": "航海王"
+    },
+    {
+      "game_key": "op",
+      "game_sub_key": "default",
+      "language": "日文",
+      "name": "航海王 日文",
+      "game_name": "航海王"
+    },
+    {
+      "game_key": "op",
+      "game_sub_key": "en",
+      "language": "英文",
+      "name": "航海王 英文",
+      "game_name": "航海王"
+    },
+    {
+      "game_key": "dgm",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "数码宝贝 简中",
+      "game_name": "数码宝贝"
+    },
+    {
+      "game_key": "ws",
+      "game_sub_key": "default",
+      "language": "日文",
+      "name": "WS黑白双翼 日文",
+      "game_name": "WS黑白双翼"
+    },
+    {
+      "game_key": "ws",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "WS黑白双翼 简中",
+      "game_name": "WS黑白双翼"
+    },
+    {
+      "game_key": "ua",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "携战之境UA 简中",
+      "game_name": "携战之境UA"
+    },
+    {
+      "game_key": "ua",
+      "game_sub_key": "default",
+      "language": "日文",
+      "name": "携战之境UA 日文",
+      "game_name": "携战之境UA"
+    },
+    {
+      "game_key": "vg",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "VG卡片战斗先导者 简中",
+      "game_name": "VG卡片战斗先导者"
+    },
+    {
+      "game_key": "vg",
+      "game_sub_key": "default",
+      "language": "日文",
+      "name": "VG卡片战斗先导者 日文",
+      "game_name": "VG卡片战斗先导者"
+    },
+    {
+      "game_key": "gundam",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "高达GCG 简中",
+      "game_name": "高达GCG"
+    },
+    {
+      "game_key": "sve",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "影之诗 简中",
+      "game_name": "影之诗"
+    },
+    {
+      "game_key": "palworld",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "幻兽帕鲁 简中",
+      "game_name": "幻兽帕鲁"
+    },
+    {
+      "game_key": "wwcg",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "鸣潮：对决 简中",
+      "game_name": "鸣潮：对决"
+    },
+    {
+      "game_key": "mwcyjz",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "超英击战",
+      "game_name": "超英击战"
+    },
+    {
+      "game_key": "pns",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "战双帕弥什",
+      "game_name": "战双帕弥什"
+    },
+    {
+      "game_key": "zenlesszz",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "绝区零收藏卡 简中",
+      "game_name": "绝区零收藏卡"
+    },
+    {
+      "game_key": "kyxgzf",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "峡谷争锋 简中",
+      "game_name": "峡谷争锋"
+    },
+    {
+      "game_key": "mtg",
+      "game_sub_key": "en",
+      "language": "英文",
+      "name": "万智牌 英文",
+      "game_name": "万智牌"
+    },
+    {
+      "game_key": "mtg",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "万智牌 简中",
+      "game_name": "万智牌"
+    },
+    {
+      "game_key": "ykzmdj",
+      "game_sub_key": "sc",
+      "name": "三国杀正面对决 简中",
+      "game_name": "三国杀正面对决"
+    },
+    {
+      "game_key": "kyyj",
+      "game_sub_key": "sc",
+      "name": "卡游一决对战",
+      "game_name": "卡游一决对战"
+    },
+    {
+      "game_key": "sgsctzy",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "三国杀：承天之弈 简中",
+      "game_name": "三国杀：承天之弈"
+    },
+    {
+      "game_key": "fab",
+      "game_sub_key": "en",
+      "language": "英文",
+      "name": "赤魂战纪 英文",
+      "game_name": "赤魂战纪"
+    },
+    {
+      "game_key": "aashtcg",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "星之烬 简中",
+      "game_name": "星之烬"
+    },
+    {
+      "game_key": "lol",
+      "game_sub_key": "tc",
+      "language": "繁中",
+      "name": "符文战场 繁中",
+      "game_name": "符文战场"
+    },
+    {
+      "game_key": "palworld",
+      "game_sub_key": "jp",
+      "language": "日文",
+      "name": "幻兽帕鲁 日文",
+      "game_name": "幻兽帕鲁"
+    },
+    {
+      "game_key": "pkm",
+      "game_sub_key": "tc",
+      "language": "繁中",
+      "name": "宝可梦 繁中",
+      "game_name": "宝可梦"
+    },
+    {
+      "game_key": "naruto",
+      "game_sub_key": "en",
+      "language": "英文",
+      "name": "火影忍者 英文",
+      "game_name": "火影忍者"
+    },
+    {
+      "game_key": "lcn",
+      "game_sub_key": "default",
+      "language": "英文",
+      "name": "迪士尼洛卡纳 英文",
+      "game_name": "迪士尼洛卡纳"
+    },
+    {
+      "game_key": "lcn",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "迪士尼洛卡纳 简中",
+      "game_name": "迪士尼洛卡纳"
+    },
+    {
+      "game_key": "conan",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "柯南DCCG 简中",
+      "game_name": "柯南DCCG"
+    },
+    {
+      "game_key": "conan",
+      "game_sub_key": "default",
+      "language": "日文",
+      "name": "柯南DCCG 日文",
+      "game_name": "柯南DCCG"
+    },
+    {
+      "game_key": "pkmmezastar",
+      "game_sub_key": "sc",
+      "name": "宝可梦明耀之星",
+      "game_name": "宝可梦明耀之星"
+    },
+    {
+      "game_key": "ygo",
+      "game_sub_key": "rdjp",
+      "language": "RD日文",
+      "name": "游戏王 RD日文",
+      "game_name": "游戏王"
+    },
+    {
+      "game_key": "wx",
+      "game_sub_key": "default",
+      "language": "简中",
+      "name": "WIXOSS 简中",
+      "game_name": "WIXOSS"
+    },
+    {
+      "game_key": "soccer",
+      "game_sub_key": "default",
+      "name": "Panini球星卡",
+      "game_name": "Panini球星卡"
+    },
+    {
+      "game_key": "kytopps",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "TOPPS球星卡",
+      "game_name": "TOPPS球星卡"
+    },
+    {
+      "game_key": "kylego",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "卡游乐高 简中",
+      "game_name": "卡游乐高"
+    },
+    {
+      "game_key": "pkm",
+      "game_sub_key": "pocket",
+      "language": "Pocket",
+      "name": "宝可梦 Pocket",
+      "game_name": "宝可梦"
+    },
+    {
+      "game_key": "um",
+      "game_sub_key": "sc",
+      "language": "简中",
+      "name": "奥特曼UCG 简中",
+      "game_name": "奥特曼UCG"
+    },
+    {
+      "game_key": "genshin",
+      "game_sub_key": "default",
+      "name": "七圣召唤",
+      "game_name": "七圣召唤"
+    },
+    {
+      "game_key": "pony",
+      "game_sub_key": "sc",
+      "name": "小马宝莉集换式卡牌",
+      "game_name": "小马宝莉集换式卡牌"
+    },
+    {
+      "game_key": "lol",
+      "game_sub_key": "en",
+      "language": "英文",
+      "name": "符文战场 英文",
+      "game_name": "符文战场"
+    },
+    {
+      "game_key": "mtg",
+      "game_sub_key": "jp",
+      "language": "日文",
+      "name": "万智牌 日文",
+      "game_name": "万智牌"
+    },
+    {
+      "game_key": "wwcg",
+      "game_sub_key": "jp",
+      "language": "日文",
+      "name": "鸣潮：对决 日文",
+      "game_name": "鸣潮：对决"
+    },
+    {
+      "game_key": "lcn",
+      "game_sub_key": "jp",
+      "language": "日文",
+      "name": "迪士尼洛卡纳 日文",
+      "game_name": "迪士尼洛卡纳"
+    },
+    {
+      "game_key": "al",
+      "game_sub_key": "default",
+      "name": "碧蓝航线 繁中",
+      "game_name": "碧蓝航线"
+    },
+    {
+      "game_key": "nikkena",
+      "game_sub_key": "jp",
+      "language": "日文",
+      "name": "胜利女神:妮姬",
+      "game_name": "胜利女神：妮姬"
+    },
+    {
+      "game_key": "lol",
+      "game_sub_key": "kr",
+      "language": "韩文",
+      "name": "符文战场 韩文",
+      "game_name": "符文战场"
+    },
+    {
+      "game_key": "dgm",
+      "game_sub_key": "default",
+      "language": "日文",
+      "name": "数码宝贝 日文",
+      "game_name": "数码宝贝"
+    },
+    {
+      "game_key": "um",
+      "game_sub_key": "jp",
+      "language": "日文",
+      "name": "奥特曼UCG 日文",
+      "game_name": "奥特曼UCG"
+    },
+    {
+      "game_key": "gundam",
+      "game_sub_key": "jp",
+      "language": "日文",
+      "name": "高达GCG 日文",
+      "game_name": "高达GCG"
+    },
+    {
+      "game_key": "hb",
+      "game_sub_key": "default",
+      "name": "英雄对决 简中",
+      "game_name": "英雄对决"
+    },
+    {
+      "game_key": "dbfw",
+      "game_sub_key": "default",
+      "language": "日文",
+      "name": "龙珠融合世界 日文",
+      "game_name": "龙珠融合世界"
+    },
+    {
+      "game_key": "sve",
+      "game_sub_key": "default",
+      "language": "日文",
+      "name": "影之诗 日文",
+      "game_name": "影之诗"
+    },
+    {
+      "game_key": "coll",
+      "game_sub_key": "default",
+      "name": "哪吒收藏卡",
+      "game_name": "哪吒收藏卡"
+    },
+    {
+      "game_key": "xmbl",
+      "game_sub_key": "default",
+      "name": "卡游小马宝莉 (收藏卡)",
+      "game_name": "小马宝莉收藏卡"
+    },
+    {
+      "game_key": "idv",
+      "game_sub_key": "default",
+      "name": "第五人格  (收藏卡)",
+      "game_name": "第五人格"
+    },
+    {
+      "game_key": "yrzx",
+      "game_sub_key": "default",
+      "name": "一人之下 简中",
+      "game_name": "一人之下"
+    },
+    {
+      "game_key": "kyum",
+      "game_sub_key": "default",
+      "name": "卡游奥特曼X档案 (收藏卡)",
+      "game_name": "卡游奥特曼X档案"
+    },
+    {
+      "game_key": "lolm",
+      "game_sub_key": "default",
+      "name": "英雄联盟手游  (收藏卡)",
+      "game_name": "英雄联盟收藏卡"
+    },
+    {
+      "game_key": "klsd",
+      "game_sub_key": "default",
+      "name": "卡灵时代 简中",
+      "game_name": "卡灵时代"
+    },
+    {
+      "game_key": "kkw",
+      "game_sub_key": "default",
+      "name": "卡卡沃 (收藏卡)",
+      "game_name": "卡卡沃"
+    },
+    {
+      "game_key": "kykn",
+      "game_sub_key": "default",
+      "name": "卡游柯南  (收藏卡)",
+      "game_name": "卡游柯南"
+    },
+    {
+      "game_key": "dzpd",
+      "game_sub_key": "default",
+      "name": "卡游蛋仔派对 (收藏卡)",
+      "game_name": "卡游蛋仔派对"
+    },
+    {
+      "game_key": "xj",
+      "game_sub_key": "default",
+      "name": "仙剑奇侠传 简中",
+      "game_name": "仙剑奇侠传"
+    },
+    {
+      "game_key": "kyhy",
+      "game_sub_key": "default",
+      "name": "卡游火影忍者  (收藏卡)",
+      "game_name": "卡游火影忍者"
+    },
+    {
+      "game_key": "bwp",
+      "game_sub_key": "default",
+      "name": "阴阳师百闻牌 (收藏卡)",
+      "game_name": "阴阳师百闻牌"
+    },
+    {
+      "game_key": "cyjz",
+      "game_sub_key": "default",
+      "name": "超元绝战 简中",
+      "game_name": "超元绝战"
+    },
+    {
+      "game_key": "pkm",
+      "game_sub_key": "kr",
+      "language": "韩文",
+      "name": "宝可梦 韩文",
+      "game_name": "宝可梦"
+    }
+  ],
+  "observed_catalog_urls": [
+    "https://m-static-src.jihuanshe.com/configs/category_tree/category_tree_op_sc_v2.json",
+    "https://m-static-src.jihuanshe.com/configs/category_tree/category_tree_gundam_sc_v2.json",
+    "https://m-static-src.jihuanshe.com/configs/category_tree/category_tree_lol_v2.json",
+    "https://m-static-src.jihuanshe.com/configs/category_tree/category_tree_ocg_v2.json",
+    "https://m-static-src.jihuanshe.com/configs/category_tree/category_tree_ygo_sc_v2.json",
+    "https://m-static-src.jihuanshe.com/configs/category_tree/category_tree_vg_sc_v2.json",
+    "https://m-static-src.jihuanshe.com/configs/category_tree/category_tree_vg_v2.json",
+    "https://m-static-src.jihuanshe.com/configs/category_tree/category_tree_op_v2.json"
+  ]
+}

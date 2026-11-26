@@ -14,7 +14,7 @@ import {parseArguments,acquireLock} from './collector-lifecycle.mjs';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 let options;
 try{options=parseArguments(process.argv.slice(2));}catch(error){console.error(error.message);process.exit(2);}
-const {game,number,keepAlive}=options;
+const {game,number,keepAlive,observe=false}=options;
 const startedAt=new Date();
 let output;
 async function prepareOutput(gameKey,packNumber){
@@ -51,8 +51,11 @@ function persistBridge(){
   return bridgeWrite;
 }
 process.once('SIGINT',()=>{
+  if(observe&&engine?.connected){
+    for(const id of contexts.keys())engine.send({type:'cdp',payload:{id:++sequence,method:'Runtime.evaluate',params:{contextId:id,expression:'globalThis.__jhCategoryObserver?.stop()'}}});
+  }
   engineError=new Error('Interrupted by user');
-  if(engine?.connected)engine.disconnect();
+  if(engine?.connected){if(observe)setTimeout(()=>{if(engine?.connected)engine.disconnect();},300);else engine.disconnect();}
   for(const task of pending.values()){clearTimeout(task.timer);task.reject(engineError);}pending.clear();
 });
 async function save(state) {await writeFile(output+'.tmp',JSON.stringify(state,null,2));await rename(output+'.tmp',output);}
@@ -73,15 +76,18 @@ async function evaluate(expression, awaitPromise=false) {
 try {
   await ensureBridgeDependencies(root);
   printUpdate(await checkUpdate(root));
+  let plan=[];
+  if(!observe){
   const config=number.toLowerCase()==='all'?JSON.parse(await readFile(resolve(root,'collection-packs.json'),'utf8')):{};
   const gameOrder=game==='all'?JSON.parse(await readFile(resolve(root,'collection-games.json'),'utf8')):undefined;
-  const plan=await buildCollectionPlan({game,number,config,gameOrder,report:console.log,loadCatalog:async key=>{
+  plan=await buildCollectionPlan({game,number,config,gameOrder,report:console.log,loadCatalog:async key=>{
     const url=`https://m-static-src.jihuanshe.com/configs/category_tree/category_tree_${key}_sc_v2.json?time=${Date.now()}`;
     const response=await fetch(url,{signal:AbortSignal.timeout(15000),redirect:'error'});
     if(!response.ok)throw new Error(`Catalog ${key} HTTP ${response.status}`);
     return response.json();
   }});
   console.log('Collection plan: '+plan.map(item=>`${item.game}/${item.number}`).join(', '));
+  }
   // Cold startup needs a running miniapp runtime and a subsequent app load event.
   // An existing WMPFDebugger must be stopped first to free its runtime port 9421.
   engine=fork(resolve(root,'scripts/managed-engine.cjs'),[],{cwd:root,windowsHide:true,stdio:['ignore','pipe','pipe','ipc']});
@@ -166,9 +172,33 @@ try {
     if(!context)await delay(1000);
   }
   if(!context)throw new Error('No stable, logged-in miniapp context before deadline; no collection started.');
-  console.log('Miniapp login session ready; starting collection.');
+  console.log(observe?'Miniapp ready; installing category observer.':'Miniapp login session ready; starting collection.');
   await command('Debugger.enable');
   await command('Debugger.setBreakpointsActive',{active:false});active=true;
+  if(observe){
+    const observerCode=await readFile(resolve(root,'scripts/devtools/09-observe-categories.js'),'utf8');
+    const logPath=resolve(runs,`category-observer-${startedAt.getTime()}.json`),events=[];
+    console.log('Category observer active. Switch categories manually in Jihuanshe; Ctrl+C stops.');
+    console.log('Category log: '+logPath);
+    while(!engineError){
+      if(miniappConnected){
+        await command('Runtime.enable');
+        for(const candidate of contexts.values()){
+          context=candidate.id;
+          try{
+            const valid=await evaluate('typeof wx!=="undefined" && typeof getApp==="function" && typeof require==="function" && require("config.js").appid==="wx64479c83c7630409"');
+            if(!valid)continue;
+            await evaluate(observerCode);
+            const batch=await evaluate('globalThis.__jhCategoryObserver.drain()');
+            for(const event of batch||[]){events.push(event);console.log(`Category log: ${event.kind} ${event.path||''}; mappings: ${event.mappings?.length||0}`);}
+          }catch(error){if(engineError)throw engineError;}
+        }
+      }
+      await writeFile(logPath+'.tmp',JSON.stringify({startedAt:startedAt.toISOString(),events},null,2));await rename(logPath+'.tmp',logPath);
+      await delay(1000);
+    }
+    if(engineError)throw engineError;
+  }
   const code=await readFile(resolve(root,'scripts/devtools/08-auto-collect.js'),'utf8');
   for(const [index,{pack,number:packNumber,game:jobGame}] of plan.entries()){
     if(engineError)throw engineError;
