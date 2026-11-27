@@ -19,3 +19,11 @@ test('observer preserves request behavior and filters credentials from responses
  vm.runInContext(code,box);box.__jhCategoryObserver.stop();assert.equal(box.wx.request,request);assert.equal(box.wx.cloud.callFunction,cloud);
 });
 test('observer is an explicit mode',()=>assert.equal(parseArguments(['dgm','--observe']).observe,true));
+
+test('subcategory observer records category query and returned pack IDs without credentials',()=>{
+ const box={wx:{request:options=>{options.success({data:{data:[{packId:42,packAlias:'BLZD',packName:'炽热支配',type:2,token:'SECRET'}]}});},cloud:{},getStorageInfoSync:()=>({keys:[]})},getApp:()=>({globalData:{}})};
+ vm.createContext(box);vm.runInContext(code,box);
+ box.wx.request({url:'https://example.com/categories?category_id=5750&token=SECRET'});
+ const events=box.__jhCategoryObserver.drain(),text=JSON.stringify(events);
+ assert.match(text,/5750/);assert.match(text,/BLZD/);assert.match(text,/"packId":42/);assert.equal(text.includes('SECRET'),false);
+});

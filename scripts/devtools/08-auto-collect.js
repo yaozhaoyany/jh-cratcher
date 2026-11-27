@@ -39,6 +39,7 @@
         const pack = typeof rawPack === 'string' ? JSON.parse(rawPack) : rawPack;
         if (Number(pack?.id) !== packId || Number(pagination.current_page) !== page) throw new Error('Pack/page mismatch');
         if (expectedNumber && pack.number !== expectedNumber) throw new Error('Pack number does not match requested set');
+        if (options.expectedPackName && pack.name_cn !== options.expectedPackName) throw new Error('Pack name does not match the observed ordinary child pack');
         const total = Number(pagination.total), last = Number(pagination.last_page);
         if (!Number.isInteger(total) || total < 0 || !Number.isInteger(last) || last < page || last > 100) throw new Error('Invalid pagination');
         if (page === 1) {state.pack=pack;state.expected_total=total;end=last;}

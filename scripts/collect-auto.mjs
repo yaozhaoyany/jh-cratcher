@@ -1,10 +1,11 @@
 // Two-input headless collector. WMPF bridge is a managed child, CDP uses IPC.
 import { fork } from 'node:child_process';
-import { readFile, writeFile, mkdir, rename } from 'node:fs/promises';
+import { readFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve, dirname } from 'node:path';
-import {buildCollectionPlan} from './collection-plan.mjs';
-import {downloadCardImages} from './download-card-images.mjs';
+import {configuredPlan} from './configured-plan.mjs';
+import {writeJsonAtomic} from './atomic-json.mjs';
+import {packDirectoryName} from './pack-directory.mjs';
 import {checkUpdate,printUpdate} from './check-wmpf-update.mjs';
 import {ensureBridgeDependencies} from './ensure-bridge-deps.mjs';
 import {SessionReadiness} from './session-readiness.mjs';
@@ -17,13 +18,13 @@ try{options=parseArguments(process.argv.slice(2));}catch(error){console.error(er
 const {game,number,keepAlive,observe=false}=options;
 const startedAt=new Date();
 let output;
-async function prepareOutput(gameKey,packNumber){
+async function prepareOutput(gameKey,packNumber,packName){
  const time=new Date();
  const parts=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{
   timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit',
   hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'
  }).formatToParts(time).map(part=>[part.type,part.value]));
- const directory=resolve(root,'outputs',gameKey,packNumber);
+ const directory=resolve(root,'outputs',gameKey,packDirectoryName(packNumber,packName));
  await mkdir(directory,{recursive:true});
  output=resolve(directory,`${parts.year}-${parts.month}-${parts.day}_${parts.hour}-${parts.minute}-${parts.second}_${time.getTime()}.json`);
 }
@@ -45,8 +46,7 @@ let bridgeWrite=Promise.resolve();
 function persistBridge(){
   bridgeWrite=bridgeWrite.catch(()=>{}).then(async()=>{
     const snapshot={events:bridgeEvents,error:failure||engineError?.message};
-    await writeFile(bridgeOutput+'.tmp',JSON.stringify(snapshot,null,2));
-    await rename(bridgeOutput+'.tmp',bridgeOutput);
+    await writeJsonAtomic(bridgeOutput,snapshot);
   });
   return bridgeWrite;
 }
@@ -58,7 +58,7 @@ process.once('SIGINT',()=>{
   if(engine?.connected){if(observe)setTimeout(()=>{if(engine?.connected)engine.disconnect();},300);else engine.disconnect();}
   for(const task of pending.values()){clearTimeout(task.timer);task.reject(engineError);}pending.clear();
 });
-async function save(state) {await writeFile(output+'.tmp',JSON.stringify(state,null,2));await rename(output+'.tmp',output);}
+async function save(state) {await writeJsonAtomic(output,state);}
 function command(method,params={}) {
   if (engineError) return Promise.reject(engineError);
   return new Promise((resolve,reject)=>{
@@ -78,15 +78,19 @@ try {
   printUpdate(await checkUpdate(root));
   let plan=[];
   if(!observe){
-  const config=number.toLowerCase()==='all'?JSON.parse(await readFile(resolve(root,'collection-packs.json'),'utf8')):{};
-  const gameOrder=game==='all'?JSON.parse(await readFile(resolve(root,'collection-games.json'),'utf8')):undefined;
-  plan=await buildCollectionPlan({game,number,config,gameOrder,report:console.log,loadCatalog:async key=>{
-    const url=`https://m-static-src.jihuanshe.com/configs/category_tree/category_tree_${key}_sc_v2.json?time=${Date.now()}`;
+  const config=JSON.parse(await readFile(resolve(root,'collection-config.json'),'utf8'));
+  plan=await configuredPlan(config,game,number,async(key,catalogFile)=>{
+    const url=`https://m-static-src.jihuanshe.com/configs/category_tree/${catalogFile}?time=${Date.now()}`;
     const response=await fetch(url,{signal:AbortSignal.timeout(15000),redirect:'error'});
     if(!response.ok)throw new Error(`Catalog ${key} HTTP ${response.status}`);
-    return response.json();
-  }});
-  console.log('Collection plan: '+plan.map(item=>`${item.game}/${item.number}`).join(', '));
+    const catalog=await response.json();
+    // Preserve the actual server aliases even if resolving the plan fails.
+    const catalogOutput=resolve(runs,`catalog-${catalogFile}`);
+    await writeJsonAtomic(catalogOutput,catalog);
+    console.log('Catalog saved: '+catalogOutput);
+    return catalog;
+  },console.log);
+  console.log('Collection plan: '+plan.map(item=>`${item.category}/${item.number}`).join(', '));
   }
   // Cold startup needs a running miniapp runtime and a subsequent app load event.
   // An existing WMPFDebugger must be stopped first to free its runtime port 9421.
@@ -194,18 +198,18 @@ try {
           }catch(error){if(engineError)throw engineError;}
         }
       }
-      await writeFile(logPath+'.tmp',JSON.stringify({startedAt:startedAt.toISOString(),events},null,2));await rename(logPath+'.tmp',logPath);
+      await writeJsonAtomic(logPath,{startedAt:startedAt.toISOString(),events});
       await delay(1000);
     }
     if(engineError)throw engineError;
   }
   const code=await readFile(resolve(root,'scripts/devtools/08-auto-collect.js'),'utf8');
-  for(const [index,{pack,number:packNumber,game:jobGame}] of plan.entries()){
+  for(const [index,{pack,number:packNumber,game:jobGame,gameSubKey,category}] of plan.entries()){
     if(engineError)throw engineError;
     if(!miniappConnected||!contexts.has(context))throw new Error('Miniapp session lost; remaining packs were not collected.');
     console.log(`Pack ${index+1}/${plan.length}: ${jobGame}/${packNumber} / ${pack.packName} (${pack.packId})`);
-    await prepareOutput(jobGame,packNumber);
-    const options={packId:Number(pack.packId),gameKey:jobGame,gameSubKey:'sc',expectedNumber:pack.packAlias};
+    await prepareOutput(category,packNumber,pack.packName);
+    const options={packId:Number(pack.packId),gameKey:jobGame,gameSubKey,...(pack.verifyPackName?{expectedPackName:pack.packName}:{expectedNumber:pack.packAlias})};
     await evaluate(`globalThis.__jhCollectOptions=${JSON.stringify(options)};\n${code}`);
     const finish=Date.now()+360000;
     let previous=-1;
@@ -218,10 +222,6 @@ try {
     }
     const final=JSON.parse(await readFile(output,'utf8'));
     if(!final.complete) {await evaluate('globalThis.__jhAutoRun.cancel=true');throw new Error('Collection deadline exceeded; partial output saved');}
-    console.log('Downloading card images...');
-    final.images=await downloadCardImages(final.cards,dirname(output),{stopped:()=>!!engineError});
-    await save(final);
-    console.log('Images: '+JSON.stringify(final.images));
     bridgeEvents.push({at:new Date().toISOString(),type:'bridge-status',phase:'pack-complete',game:jobGame,number:packNumber,output});
     await persistBridge();
     if(index+1<plan.length)await delay(1000);

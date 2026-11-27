@@ -20,11 +20,26 @@ WMPF 桥接现已登记为本地项目依赖。每次采集前自动检查依赖
 
 ## 使用入口
 
+Windows写盘遇到EPERM/EACCES/EBUSY时，会对本地临时文件写入/原子替换分别有限重试（最多8次），不重发采集请求。若替换仍失败，保留旧JSON与最新.tmp快照并报告路径，不先删旧结果。2026-11-26的AD-01末页重命名失败已从完整.tmp恢复：20页293版本，恢复前副本在runs/recovery-ad01-*。
+
+卡牌图片仅保存接口返回的 `image_url`。图片下载模块及本地图片缓存逻辑已移除；采集不再创建images文件夹、image_file字段或图片下载统计。
+
+卡包显示名与目录名统一使用“编号 名称”（中间一个空格），例如 `GD03 铁华挽歌`、`BT-25 双重革命`。配置packs条目的number保留服务端编号，name保存完整显示名；重名卡包另保留packId等明确选择。输出目录为 `outputs/<分类id>/<编号 名称>/`，内部保存日期时间JSON，卡牌保留image_url，不下载图片。运行时目录名称来自实际选中卡包的packName，Windows不允许的字符会替换为下划线。
+
+卡包重名时，packs可混合使用字符串和显式对象，例如 `["GD01", {"number":"GD03","packId":140}]`。该ID仍须匹配目录中的编号、游戏、语言与可见状态；不会随意选择第一个同名条目。单包命令GD03也会复用该配置。未配置ID的重名条目会报错并列出候选ID及名称，方便人工确认。当前gundam_sc/GD03已明确选择铁华挽歌140，排除发售纪念赛100030。
+
+当前配置为 `collection-config.json`（schema_version=2），79条独立“品类+语言”记录，每条直接包含id、name、game_key、game_sub_key、enabled、catalog_file、packs；已移除languages嵌套。id用于命令选择和输出目录，game_key/game_sub_key仅用于服务端调用。数组顺序决定采集顺序，enabled控制all，显式选择可运行未启用的条目。
+
+例如 `.\collect-auto.ps1 dgm_sc` 选择数码宝贝简中，`.\collect-auto.ps1 dgm_default` 选择数码宝贝日文；`.\collect-auto.ps1 all` 按配置逐条执行启用且非空的清单。旧的dgm/gundam/ygo/op短命令兼容映射到对应sc条目；无sc且存在多语言时需指定完整id，程序不猜语言。dgm_sc保留EX-12、BT-25，gundam_sc保留GD-06、GD-05，其他新增语言默认关闭且卡包为空。catalog_file为null表示目录尚未核实，填入卡包后也不能直接运行，须先确认目录地址。
+
+输出改为 `outputs/<分类id>/<卡包>/`，例如 `outputs/dgm_sc/BT-25/` 和 `outputs/dgm_default/BT-25/`，避免不同语言互相覆盖；历史outputs/dgm等目录未自动搬迁，
+
+
+
+
 一级品类接口调查：运行 `.\observe-categories.ps1`，在终端提示 `Category observer active` 后手动打开游戏选择面板、切换高达/游戏王等品类。该模式复用内嵌桥接并自动启动小程序，不执行采集清单；观察wx.request及云函数调用，记录去掉查询串的路径、白名单品类字段，并尝试读取分类缓存。日志每秒保存到 `runs/category-observer-<时间戳>.json`。不保存请求头、Token或完整业务响应。运行前先停止其他采集器；结束在原终端Ctrl+C，桥接停止时调试小程序可能关闭。被缓存的函数引用或只读API可能绕过观察钩子，因此无日志不代表没有分类接口，首次安装状态也会记入日志。
 
-自动入口在每包数据保存后下载图片至 `outputs/<游戏>/<卡包>/images/`，命名为 `编号number 稀有度rarity.jpg`（扩展名取响应类型）。同名版本加版本ID后缀；非法Windows文件名字符替换为下划线。JSON保留image_url，并增加相对路径image_file和images统计。images/index.json记录URL、文件及错误，相同版本且URL未变时复用已有图片；失败不影响卡牌数据，会打印错误，下一次运行再次尝试。并发最多3个，每张超时20秒。
 
-跨品类批量采集：`.\collect-auto.ps1 all`。`collection-games.json` 的数组决定品类顺序（当前为 dgm、gdg、ygo、opcg），`collection-packs.json` 中各游戏数组决定卡包顺序。整批共用一次桥接，每项请求使用对应游戏参数，输出到 `outputs/<游戏>/<卡包>/`，全部完成后退出。未填写卡包的空数组会打印提示并跳过；当前仅 dgm 已填写卡包，其他品类待补。未知品类、目录缺失或卡包匹配不唯一会报错，不会猜测ID。中途失败保留已落盘结果并停止。
 
 自动采集（微信已登录、WMPF运行时可附加）：
 
@@ -32,9 +47,8 @@ WMPF 桥接现已登记为本地项目依赖。每次采集前自动检查依赖
 .\collect-auto.ps1 dgm BT-24
 ```
 
-结果按游戏和卡包保存到 `outputs/dgm/BT-24/`。文件名格式为 `YYYY-MM-DD_HH-mm-ss_毫秒时间戳.json`，日期时间使用北京时间，取该卡包开始采集的时刻。运行锁和桥接诊断日志仍保存在 `runs/`。历史文件不自动搬迁。
+结果按游戏和卡包保存到 `outputs/dgm_sc/BT-24/`。文件名格式为 `YYYY-MM-DD_HH-mm-ss_毫秒时间戳.json`，日期时间使用北京时间，取该卡包开始采集的时刻。运行锁和桥接诊断日志仍保存在 `runs/`。历史文件不自动搬迁。
 
-批量采集：`.\collect-auto.ps1 dgm all` 或 `.\collect-auto.ps1 dgm`。在根目录 `collection-packs.json` 中按游戏维护数组；当前 dgm 为 `BT-23、BT-24、EX-12、BT-25、BT-26、BT-27、EX-13`。这里的 all 指配置清单内全部卡包。程序先校验整份清单，再复用一次桥接连接顺序采集，各卡包独立保存到对应目录，文件时间为该卡包采集开始时间。整批完成后自动退出，`-KeepAlive` 则在整批完成后保持连接。中途失败立即停止，已落盘结果保留；再次运行会从清单第一项重新采集。
 
 默认在采集完成、结果保存后停止桥接子进程并释放运行锁，终端返回提示符。断开桥接可能关闭调试模式下的小程序，但不会主动退出微信。若希望采集后保留连接，使用 `.\collect-auto.ps1 dgm BT-24 -KeepAlive`，之后在原终端按 Ctrl+C 停止。
 

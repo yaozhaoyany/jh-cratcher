@@ -1,0 +1,30 @@
+{
+  "source": "runs/category-observer-1795702304699.json",
+  "expansion_endpoint": "/api/market/packs/get-packs-by-parent-category-id",
+  "packs": [
+    {
+      "number": "BLZD",
+      "categoryId": 5750,
+      "packId": 100005,
+      "name": "炽热支配"
+    },
+    {
+      "number": "CORI",
+      "categoryId": 5761,
+      "packId": 100055,
+      "name": "混沌原初"
+    },
+    {
+      "number": "BETB",
+      "categoryId": 5778,
+      "packId": 100136,
+      "name": "勇无止尽"
+    },
+    {
+      "number": "IMPH",
+      "categoryId": 5783,
+      "packId": 100216,
+      "name": "不死凤凰"
+    }
+  ]
+}

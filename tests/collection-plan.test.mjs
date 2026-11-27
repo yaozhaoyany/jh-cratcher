@@ -5,6 +5,23 @@ import {parseArguments} from '../scripts/collector-lifecycle.mjs';
 const pack=(alias,id)=>({packAlias:alias,packId:id,type:2,game_key:'dgm',game_sub_key:'sc'});
 const tree=[{packList:[pack('BT-24',1),pack('EX-13',2)]}];
 
+test('mixed pack list honors pinned ID for batch and single-pack collection',()=>{
+ const config={dgm:['BT-24',{number:'EX-13',packId:3}]};
+ const catalog=[{packList:[...tree[0].packList,pack('EX-13',3)]}];
+ assert.deepEqual(collectionPlan(config,catalog,'dgm','all').map(p=>p.pack.packId),[1,3]);
+ assert.equal(collectionPlan(config,catalog,'dgm','EX-13')[0].pack.packId,3);
+ assert.throws(()=>collectionPlan({dgm:[{number:'EX-13',packId:'3'}]},catalog,'dgm','all'),/Invalid configured/);
+});
+
+test('full set aliases with parentheses work in configured lists and CLI arguments',()=>{
+ const names=['BLZD(1304)','CORI(1305)','BETB(1306)','IMPH(1307)'];
+ const catalog=[{packList:names.map((name,index)=>({...pack(name,index+1),game_key:'ygo'}))}];
+ const plan=collectionPlan({ygo:names},catalog,'ygo','all');
+ assert.deepEqual(plan.map(p=>p.number),names);
+ assert.equal(parseArguments(['ygo_sc','BLZD(1304)']).number,'BLZD(1304)');
+ assert.throws(()=>collectionPlan({ygo:['../bad']},catalog,'ygo','all'));
+});
+
 test('global batch preserves game and pack order and scopes duplicate IDs to their game',async()=>{
  const calls=[],messages=[];
  const plan=await buildCollectionPlan({game:'all',number:'all',gameOrder:['ygo','dgm','opcg','dgm'],config:{ygo:['P-1'],dgm:['EX-13','BT-24'],opcg:[]},report:m=>messages.push(m),loadCatalog:async key=>{

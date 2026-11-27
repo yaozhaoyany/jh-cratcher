@@ -2,7 +2,7 @@
 (() => {
  if(globalThis.__jhCategoryObserver)return globalThis.__jhCategoryObserver.status;
  const events=[],originals=[],status={request:false,cloud:false};
- const fields=['game_key','gameKey','game_sub_key','gameSubKey','language','name','name_cn','name_origin','game_name','gameName','title','key','code','id','categoryId','categoryName'];
+ const fields=['game_key','gameKey','game_sub_key','gameSubKey','language','name','name_cn','name_origin','game_name','gameName','title','key','code','id','categoryId','category_id','categoryName','categoryAlias','packId','pack_id','packName','packAlias','type','page','current_page','last_page','total'];
  function text(value){return typeof value==='string'&&value.length<=150&&!/eyJ[A-Za-z0-9_-]+\./.test(value)?value:undefined;}
  function mappings(value){
   const rows=[],seen=new Set();let budget=3000;
@@ -11,7 +11,7 @@
    seen.add(node);
    if(!Array.isArray(node)){
     const game=node.game_key??node.gameKey;
-    if(game!==undefined||(/game|categor|config/i.test(path)&&(node.key!==undefined||node.code!==undefined)&&(node.name||node.name_cn||node.title))){
+    if(game!==undefined||node.categoryId!==undefined||node.category_id!==undefined||node.packId!==undefined||node.pack_id!==undefined||(/game|categor|config/i.test(path)&&(node.key!==undefined||node.code!==undefined)&&(node.name||node.name_cn||node.title))){
      const row={};for(const key of fields){const v=node[key];if(typeof v==='number')row[key]=v;else if(text(v)!==undefined)row[key]=v;}
      rows.push(row);
     }
@@ -22,7 +22,15 @@
  }
  function push(event){events.push({at:new Date().toISOString(),...event});if(events.length>1000)events.shift();}
  function source(url){return String(url||'').split(/[?#]/)[0].replace(/\/\/[^/]*@/,'//[redacted]@').slice(0,300);}
- function capture(kind,path,data){try{push({kind,path:source(path),mappings:mappings(data)});}catch{}}
+ function capture(kind,path,data){try{
+  const query={};
+  for(const pair of String(path||'').split('?').slice(1).join('?').split('#')[0].split('&')){
+   const index=pair.indexOf('=');if(index<0)continue;
+   const key=decodeURIComponent(pair.slice(0,index));
+   if(['game_key','game_sub_key','categoryId','category_id','packId','pack_id','page'].includes(key))query[key]=decodeURIComponent(pair.slice(index+1));
+  }
+  push({kind,path:source(path),mappings:mappings([data,query])});
+ }catch{}}
  function wrap(target,key,make){
   try{const original=target?.[key];if(typeof original!=='function')return false;
    const wrapped=make(original);target[key]=wrapped;if(target[key]!==wrapped)return false;

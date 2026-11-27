@@ -1,0 +1,897 @@
+{
+  "schema_version": 2,
+  "games": [
+    {
+      "id": "dgm_sc",
+      "name": "数码宝贝 简中",
+      "game_key": "dgm",
+      "game_sub_key": "sc",
+      "enabled": true,
+      "catalog_file": "category_tree_dgm_sc_v2.json",
+      "packs": [
+        {
+          "number": "BT-24",
+          "name": "BT-24 时空异客"
+        },
+        {
+          "number": "LM-07",
+          "name": "LM-07 限定补充包 ANOTHER KNIGHT"
+        },
+        {
+          "number": "EX-11",
+          "name": "EX-11 DAWN OF LIBERATOR"
+        },
+        {
+          "number": "AD-01",
+          "name": "AD-01 DIGIMON GENERATION"
+        },
+        {
+          "number": "BT-25",
+          "name": "BT-25 双重革命"
+        },
+        {
+          "number": "EX-12",
+          "name": "EX-12 DIGITAL WORLD SHAMBALA"
+        },
+        {
+          "number": "BT-26",
+          "name": "BT-26 TIMELESS BONDS"
+        },
+        {
+          "number": "EX-13",
+          "name": "EX-13 CHIVALROUS XIII"
+        },
+        {
+          "number": "LM-08",
+          "name": "LM-08 限定补充包 FINAL CREST"
+        }
+      ]
+    },
+    {
+      "id": "dgm_default",
+      "name": "数码宝贝 日文",
+      "game_key": "dgm",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "gundam_sc",
+      "name": "高达GCG 简中",
+      "game_key": "gundam",
+      "game_sub_key": "sc",
+      "enabled": true,
+      "catalog_file": "category_tree_gundam_sc_v2.json",
+      "packs": [
+        {
+          "number": "GD01",
+          "name": "GD01 新人类崛起"
+        },
+        {
+          "number": "GD02",
+          "name": "GD02 双重冲击"
+        },
+        {
+          "number": "GD03",
+          "packId": 140,
+          "name": "GD03 铁华挽歌"
+        },
+        {
+          "number": "GD04",
+          "name": "GD04 幻影疾袭"
+        },
+        {
+          "number": "EB01",
+          "name": "EB01 永恒核心 Eternal Nexus"
+        },
+        {
+          "number": "GD05",
+          "name": "GD05 自由跃升"
+        },
+        {
+          "number": "SLB01",
+          "name": "SLB01 势力激突"
+        },
+        {
+          "number": "GD06",
+          "name": "GD06 星尘轨迹"
+        }
+      ]
+    },
+    {
+      "id": "gundam_jp",
+      "name": "高达GCG 日文",
+      "game_key": "gundam",
+      "game_sub_key": "jp",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "ygo_sc",
+      "name": "游戏王 简中",
+      "game_key": "ygo",
+      "game_sub_key": "sc",
+      "enabled": true,
+      "catalog_file": "category_tree_ygo_sc_v2.json",
+      "packs": [
+        {
+          "number": "BLZD",
+          "packId": 100005,
+          "categoryId": 5750,
+          "name": "BLZD 炽热支配"
+        },
+        {
+          "number": "CORI",
+          "packId": 100055,
+          "categoryId": 5761,
+          "name": "CORI 混沌原初"
+        },
+        {
+          "number": "BETB",
+          "packId": 100136,
+          "name": "BETB 勇无止尽"
+        },
+        {
+          "number": "IMPH",
+          "packId": 100216,
+          "name": "IMPH 不死凤凰"
+        }
+      ]
+    },
+    {
+      "id": "ygo_ocg",
+      "name": "游戏王 日文",
+      "game_key": "ygo",
+      "game_sub_key": "ocg",
+      "enabled": false,
+      "catalog_file": "category_tree_ocg_v2.json",
+      "packs": []
+    },
+    {
+      "id": "ygo_tcg",
+      "name": "游戏王 英文",
+      "game_key": "ygo",
+      "game_sub_key": "tcg",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "ygo_rdjp",
+      "name": "游戏王 RD日文",
+      "game_key": "ygo",
+      "game_sub_key": "rdjp",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "op_sc",
+      "name": "航海王 简中",
+      "game_key": "op",
+      "game_sub_key": "sc",
+      "enabled": true,
+      "catalog_file": "category_tree_op_sc_v2.json",
+      "packs": [
+        {
+          "number": "OPC-09",
+          "name": "OPC-09 新帝降临"
+        },
+        {
+          "number": "OPC-10",
+          "name": "OPC-10 王之血脉"
+        },
+        {
+          "number": "OPC-11",
+          "name": "OPC-11 神速之拳"
+        },
+        {
+          "number": "EBC-02",
+          "name": "EBC-02 Anime 25th Collection"
+        },
+        {
+          "number": "OPC-12",
+          "name": "OPC-12 师徒之绊"
+        },
+        {
+          "number": "PRBC-02",
+          "name": "PRBC-02 历代典藏合集2"
+        },
+        {
+          "number": "OPC-13",
+          "name": "OPC-13 继承的意志"
+        },
+        {
+          "number": "EBC-03",
+          "name": "EBC-03 ONE PIECE Heroines Edition"
+        },
+        {
+          "number": "OPC-14",
+          "name": "OPC-14 苍海七杰"
+        },
+        {
+          "number": "EBC-04",
+          "name": "EBC-04 特别补充包 艾格赫德危机"
+        },
+        {
+          "number": "OPC-15",
+          "name": "OPC-15 神之岛的冒险"
+        },
+        {
+          "number": "OPC-16",
+          "name": "OPC-16 决战之时"
+        },
+        {
+          "number": "OPC-17",
+          "name": "OPC-17 最强斗士"
+        },
+        {
+          "number": "EBC-05",
+          "name": "EBC-05 特别补充包 ONE PIECE Heroines Edition vol.2"
+        },
+        {
+          "number": "OPC-18",
+          "name": "OPC-18 神之支配"
+        }
+      ]
+    },
+    {
+      "id": "op_default",
+      "name": "航海王 日文",
+      "game_key": "op",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": "category_tree_op_v2.json",
+      "packs": []
+    },
+    {
+      "id": "op_en",
+      "name": "航海王 英文",
+      "game_key": "op",
+      "game_sub_key": "en",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "tcgsupply_default",
+      "name": "周边",
+      "game_key": "tcgsupply",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "pkm_sc",
+      "name": "宝可梦 简中",
+      "game_key": "pkm",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "pkm_jp",
+      "name": "宝可梦 日文",
+      "game_key": "pkm",
+      "game_sub_key": "jp",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "pkm_en",
+      "name": "宝可梦 英文",
+      "game_key": "pkm",
+      "game_sub_key": "en",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "pkm_tc",
+      "name": "宝可梦 繁中",
+      "game_key": "pkm",
+      "game_sub_key": "tc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "pkm_pocket",
+      "name": "宝可梦 Pocket",
+      "game_key": "pkm",
+      "game_sub_key": "pocket",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "pkm_kr",
+      "name": "宝可梦 韩文",
+      "game_key": "pkm",
+      "game_sub_key": "kr",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "lol_default",
+      "name": "符文战场 简中",
+      "game_key": "lol",
+      "game_sub_key": "default",
+      "enabled": true,
+      "catalog_file": "category_tree_lol_v2.json",
+      "packs": [
+        {
+          "number": "OGN",
+          "packId": 7,
+          "name": "OGN 起源"
+        },
+        {
+          "number": "SFD",
+          "packId": 34,
+          "name": "SFD 铸魂淬炼"
+        },
+        {
+          "number": "UNL",
+          "packId": 100015,
+          "name": "UNL 破限"
+        },
+        {
+          "number": "VEN",
+          "packId": 100036,
+          "name": "VEN 化神争锋"
+        },
+        {
+          "number": "RAD",
+          "packId": 100072,
+          "name": "RAD 辉耀群星"
+        }
+      ]
+    },
+    {
+      "id": "lol_tc",
+      "name": "符文战场 繁中",
+      "game_key": "lol",
+      "game_sub_key": "tc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "lol_en",
+      "name": "符文战场 英文",
+      "game_key": "lol",
+      "game_sub_key": "en",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "lol_kr",
+      "name": "符文战场 韩文",
+      "game_key": "lol",
+      "game_sub_key": "kr",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "ws_sc",
+      "name": "WS黑白双翼 简中",
+      "game_key": "ws",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "ws_default",
+      "name": "WS黑白双翼 日文",
+      "game_key": "ws",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "ua_sc",
+      "name": "携战之境UA 简中",
+      "game_key": "ua",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "ua_default",
+      "name": "携战之境UA 日文",
+      "game_key": "ua",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "vg_sc",
+      "name": "VG卡片战斗先导者 简中",
+      "game_key": "vg",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": "category_tree_vg_sc_v2.json",
+      "packs": []
+    },
+    {
+      "id": "vg_default",
+      "name": "VG卡片战斗先导者 日文",
+      "game_key": "vg",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": "category_tree_vg_v2.json",
+      "packs": []
+    },
+    {
+      "id": "sve_sc",
+      "name": "影之诗 简中",
+      "game_key": "sve",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "sve_default",
+      "name": "影之诗 日文",
+      "game_key": "sve",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "palworld_sc",
+      "name": "幻兽帕鲁 简中",
+      "game_key": "palworld",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "palworld_jp",
+      "name": "幻兽帕鲁 日文",
+      "game_key": "palworld",
+      "game_sub_key": "jp",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "wwcg_sc",
+      "name": "鸣潮：对决 简中",
+      "game_key": "wwcg",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "wwcg_jp",
+      "name": "鸣潮：对决 日文",
+      "game_key": "wwcg",
+      "game_sub_key": "jp",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "mwcyjz_sc",
+      "name": "超英击战",
+      "game_key": "mwcyjz",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "pns_sc",
+      "name": "战双帕弥什",
+      "game_key": "pns",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "zenlesszz_sc",
+      "name": "绝区零收藏卡 简中",
+      "game_key": "zenlesszz",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "kyxgzf_sc",
+      "name": "峡谷争锋 简中",
+      "game_key": "kyxgzf",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "mtg_sc",
+      "name": "万智牌 简中",
+      "game_key": "mtg",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "mtg_en",
+      "name": "万智牌 英文",
+      "game_key": "mtg",
+      "game_sub_key": "en",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "mtg_jp",
+      "name": "万智牌 日文",
+      "game_key": "mtg",
+      "game_sub_key": "jp",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "ykzmdj_sc",
+      "name": "三国杀正面对决 简中",
+      "game_key": "ykzmdj",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "kyyj_sc",
+      "name": "卡游一决对战",
+      "game_key": "kyyj",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "sgsctzy_sc",
+      "name": "三国杀：承天之弈 简中",
+      "game_key": "sgsctzy",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "fab_en",
+      "name": "赤魂战纪 英文",
+      "game_key": "fab",
+      "game_sub_key": "en",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "aashtcg_sc",
+      "name": "星之烬 简中",
+      "game_key": "aashtcg",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "naruto_en",
+      "name": "火影忍者 英文",
+      "game_key": "naruto",
+      "game_sub_key": "en",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "lcn_sc",
+      "name": "迪士尼洛卡纳 简中",
+      "game_key": "lcn",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "lcn_default",
+      "name": "迪士尼洛卡纳 英文",
+      "game_key": "lcn",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "lcn_jp",
+      "name": "迪士尼洛卡纳 日文",
+      "game_key": "lcn",
+      "game_sub_key": "jp",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "conan_sc",
+      "name": "柯南DCCG 简中",
+      "game_key": "conan",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "conan_default",
+      "name": "柯南DCCG 日文",
+      "game_key": "conan",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "pkmmezastar_sc",
+      "name": "宝可梦明耀之星",
+      "game_key": "pkmmezastar",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "wx_default",
+      "name": "WIXOSS 简中",
+      "game_key": "wx",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "soccer_default",
+      "name": "Panini球星卡",
+      "game_key": "soccer",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "kytopps_sc",
+      "name": "TOPPS球星卡",
+      "game_key": "kytopps",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "kylego_sc",
+      "name": "卡游乐高 简中",
+      "game_key": "kylego",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "um_sc",
+      "name": "奥特曼UCG 简中",
+      "game_key": "um",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "um_jp",
+      "name": "奥特曼UCG 日文",
+      "game_key": "um",
+      "game_sub_key": "jp",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "genshin_default",
+      "name": "七圣召唤",
+      "game_key": "genshin",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "pony_sc",
+      "name": "小马宝莉集换式卡牌",
+      "game_key": "pony",
+      "game_sub_key": "sc",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "al_default",
+      "name": "碧蓝航线 繁中",
+      "game_key": "al",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "nikkena_jp",
+      "name": "胜利女神:妮姬",
+      "game_key": "nikkena",
+      "game_sub_key": "jp",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "hb_default",
+      "name": "英雄对决 简中",
+      "game_key": "hb",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "dbfw_default",
+      "name": "龙珠融合世界 日文",
+      "game_key": "dbfw",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "coll_default",
+      "name": "哪吒收藏卡",
+      "game_key": "coll",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "xmbl_default",
+      "name": "卡游小马宝莉 (收藏卡)",
+      "game_key": "xmbl",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "idv_default",
+      "name": "第五人格  (收藏卡)",
+      "game_key": "idv",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "yrzx_default",
+      "name": "一人之下 简中",
+      "game_key": "yrzx",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "kyum_default",
+      "name": "卡游奥特曼X档案 (收藏卡)",
+      "game_key": "kyum",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "lolm_default",
+      "name": "英雄联盟手游  (收藏卡)",
+      "game_key": "lolm",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "klsd_default",
+      "name": "卡灵时代 简中",
+      "game_key": "klsd",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "kkw_default",
+      "name": "卡卡沃 (收藏卡)",
+      "game_key": "kkw",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "kykn_default",
+      "name": "卡游柯南  (收藏卡)",
+      "game_key": "kykn",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "dzpd_default",
+      "name": "卡游蛋仔派对 (收藏卡)",
+      "game_key": "dzpd",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "xj_default",
+      "name": "仙剑奇侠传 简中",
+      "game_key": "xj",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "kyhy_default",
+      "name": "卡游火影忍者  (收藏卡)",
+      "game_key": "kyhy",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "bwp_default",
+      "name": "阴阳师百闻牌 (收藏卡)",
+      "game_key": "bwp",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    },
+    {
+      "id": "cyjz_default",
+      "name": "超元绝战 简中",
+      "game_key": "cyjz",
+      "game_sub_key": "default",
+      "enabled": false,
+      "catalog_file": null,
+      "packs": []
+    }
+  ]
+}

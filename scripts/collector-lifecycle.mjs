@@ -4,7 +4,7 @@ export function parseArguments(args){
  const [game,...rest]=args;
  const number=rest[0]&&!rest[0].startsWith('--')?rest.shift():'all';
  const flags=rest;
- if(!game||!number||!/^[a-z0-9_]+$/.test(game)||!/^[a-zA-Z0-9_-]+$/.test(number)||flags.length>1||flags.some(flag=>!['--keep-alive','--observe'].includes(flag)))
+ if(!game||!number||!/^[a-z0-9_]+$/.test(game)||!/^[a-zA-Z0-9_()-]+$/.test(number)||flags.length>1||flags.some(flag=>!['--keep-alive','--observe'].includes(flag)))
   throw new Error('Usage: node scripts/collect-auto.mjs dgm [BT-27|all] [--keep-alive]');
  return {game,number,keepAlive:flags.includes('--keep-alive'),...(flags.includes('--observe')?{observe:true}:{})};
 }

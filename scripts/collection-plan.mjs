@@ -19,19 +19,26 @@ export async function buildCollectionPlan({game,number,config,gameOrder,loadCata
  return plan;
 }
 
-export function collectionPlan(config,tree,game,number){
+export function collectionPlan(config,tree,game,number,language='sc'){
  const batch=number.toLowerCase()==='all';
- const requested=batch?config?.[game]:[number];
+ let requested=batch?config?.[game]:[number];
+ if(!batch){
+  const pinned=(config?.[game]||[]).filter(entry=>entry&&typeof entry==='object'&&entry.packId!==undefined&&normalizePack(entry.number)===normalizePack(number));
+  if(pinned.length>1)throw new Error(`Multiple configured pack IDs for ${game}/${number}; use the configured batch list`);
+  if(pinned.length===1)requested=pinned;
+ }
  if(!Array.isArray(requested)||!requested.length)throw new Error(`No packs configured for ${game}; edit collection-packs.json`);
  const seenNames=new Set(),seenIds=new Set(),plan=[];
  for(const entry of requested){
-  if(typeof entry!=='string'||!/^[a-zA-Z0-9_-]+$/.test(entry)||entry.toLowerCase()==='all')throw new Error(`Invalid configured pack for ${game}`);
-  const key=normalizePack(entry);
+  const number=typeof entry==='string'?entry:entry?.number;
+  const packId=typeof entry==='object'&&entry!==null?entry.packId:undefined;
+  if(typeof number!=='string'||!/^[a-zA-Z0-9_()-]+$/.test(number)||number.toLowerCase()==='all'||(packId!==undefined&&(!Number.isSafeInteger(packId)||packId<=0)))throw new Error(`Invalid configured pack for ${game}`);
+  const key=normalizePack(number)+':'+(packId??'auto');
   if(seenNames.has(key))continue;seenNames.add(key);
   // Resolve the entire plan before attaching; missing/ambiguous packs stop
   // immediately rather than silently skipping configured items.
-  const pack=resolvePack(tree,game,entry);
-  if(!seenIds.has(Number(pack.packId))){plan.push({number:entry.toUpperCase(),pack});seenIds.add(Number(pack.packId));}
+  const pack=resolvePack(tree,game,number,language,packId,typeof entry==='object'?entry.categoryId:undefined);
+  if(!seenIds.has(Number(pack.packId))){plan.push({number:number.toUpperCase(),pack});seenIds.add(Number(pack.packId));}
  }
  return plan;
 }
