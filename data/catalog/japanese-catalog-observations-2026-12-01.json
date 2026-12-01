@@ -1,0 +1,3137 @@
+{
+  "source": "runs/category-observer-1796082328390.json",
+  "observed_at": "2026-11-30T23:45:28.390Z",
+  "categories": [
+    {
+      "id": "dgm_default",
+      "catalog_file": "category_tree_dgm_v2.json",
+      "responses": [
+        {
+          "at": "2026-11-30T23:46:05.331Z",
+          "path": "https://m-static-src.jihuanshe.com/configs/category_tree/category_tree_dgm_v2.json",
+          "mappings": [
+            {
+              "categoryId": 99999,
+              "categoryName": "近期更新"
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100102,
+              "packName": "进化杯2026·第4期",
+              "packAlias": "PR-EVOCUP2026-S4",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "categoryId": 9990001,
+              "categoryName": "即将发售",
+              "categoryAlias": "新卡情报",
+              "packName": "即将发售",
+              "type": 1
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100065,
+              "packName": "限定补充包 DISTANCIA CERO",
+              "packAlias": "LM-09",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100059,
+              "packName": "驯兽师进化卡片套装 -NEXUS OF DIGIMON-",
+              "packAlias": "TCS-NOD",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100057,
+              "packName": "额外补充包 CHIVALROUS XIII",
+              "packAlias": "EX-13",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100089,
+              "packName": "最强Jump2026年11月号附录",
+              "packAlias": "PR-SJ202611",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100088,
+              "packName": "驯兽师对战包33",
+              "packAlias": "PR-TB33",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100082,
+              "packName": "驯兽师对战包32",
+              "packAlias": "PR-TB32",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100079,
+              "packName": "进化杯2026·第3期",
+              "packAlias": "PR-EVOCUP2026-S3",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100078,
+              "packName": "世界锦标赛26-27 Season 2 大型赛事上位卡牌套装",
+              "packAlias": "WCS26",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100076,
+              "packName": "世界锦标赛26-27 Season 2",
+              "packAlias": "WCS26",
+              "type": 2
+            },
+            {
+              "game_key": "tcgsupply",
+              "game_sub_key": "default",
+              "packId": 6,
+              "packName": "标准尺寸集换社周边",
+              "packAlias": "打牌周边",
+              "type": 2
+            },
+            {
+              "categoryId": 4,
+              "categoryName": "补充包"
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100065,
+              "packName": "限定补充包 DISTANCIA CERO",
+              "packAlias": "LM-09",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100057,
+              "packName": "额外补充包 CHIVALROUS XIII",
+              "packAlias": "EX-13",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100011,
+              "packName": "限定卡包08 最终顶峰",
+              "packAlias": "LM-08",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100058,
+              "packName": "补充包 TIMELESS BONDS",
+              "packAlias": "BT-26",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100052,
+              "packName": "DIGITAL WORLD SHAMBALA",
+              "packAlias": "EX-12",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100030,
+              "packName": "双重革命",
+              "packAlias": "BT-25",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100024,
+              "packName": "数码宝贝世代",
+              "packAlias": "AD-01",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100012,
+              "packName": "界放者的黎明",
+              "packAlias": "EX-11",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 359,
+              "packName": "时空异客",
+              "packAlias": "BT-24",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 337,
+              "packName": "限定卡包 另类骑士",
+              "packAlias": "LM-07",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 335,
+              "packName": "黑客休眠",
+              "packAlias": "BT-23",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 331,
+              "packName": "邪恶指令",
+              "packAlias": "EX-10",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 312,
+              "packName": "网络伊甸",
+              "packAlias": "BT-22",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 304,
+              "packName": "对战之兽",
+              "packAlias": "EX-09",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 290,
+              "packName": "限定卡包 十亿子弹",
+              "packAlias": "LM-06",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 279,
+              "packName": "限定卡包 极乐净土",
+              "packAlias": "LM-05",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 262,
+              "packName": "世界收束",
+              "packAlias": "BT-21",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 260,
+              "packName": "OVER THE X",
+              "packAlias": "BT-20",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 243,
+              "packName": "界放锁链",
+              "packAlias": "EX-08",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 230,
+              "packName": "交叉进化",
+              "packAlias": "BT-19",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 229,
+              "packName": "限定卡包 灼热白光",
+              "packAlias": "LM-04",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 207,
+              "packName": "元素继承者",
+              "packAlias": "BT-18",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 206,
+              "packName": "数码宝贝解放者",
+              "packAlias": "EX-07",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 182,
+              "packName": "秘密危机",
+              "packAlias": "BT-17",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 161,
+              "packName": "地狱升天",
+              "packAlias": "EX-06",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 147,
+              "packName": "起始观测者",
+              "packAlias": "BT-16",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 131,
+              "packName": "超越启示录",
+              "packAlias": "BT-15",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 127,
+              "packName": "限定卡包 数码兽幽灵游戏",
+              "packAlias": "LM-01",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 125,
+              "packName": "动物竞技场",
+              "packAlias": "EX-05",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 103,
+              "packName": "爆破王牌",
+              "packAlias": "BT-14",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 92,
+              "packName": "VS皇家骑士",
+              "packAlias": "BT-13",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 76,
+              "packName": "升腾之风",
+              "packAlias": "RB-01",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 75,
+              "packName": "亚种生物",
+              "packAlias": "EX-04",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 73,
+              "packName": "交错时间",
+              "packAlias": "BT-12",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 65,
+              "packName": "次元阶段",
+              "packAlias": "BT-11",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 56,
+              "packName": "龙之怒吼",
+              "packAlias": "EX-03",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 54,
+              "packName": "交错邂逅",
+              "packAlias": "BT-10",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 43,
+              "packName": "X记录",
+              "packAlias": "BT-09",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 36,
+              "packName": "数码危机",
+              "packAlias": "EX-02",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 33,
+              "packName": "新英雄",
+              "packAlias": "BT-08",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 26,
+              "packName": "下一场冒险",
+              "packAlias": "BT-07",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 24,
+              "packName": "Classic Collection",
+              "packAlias": "EX-01",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 21,
+              "packName": "双重钻石",
+              "packAlias": "BT-06",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 12,
+              "packName": "奥米加的战斗",
+              "packAlias": "BT-05",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 11,
+              "packName": "伟大传说",
+              "packAlias": "BT-04",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 7,
+              "packName": "联合冲击",
+              "packAlias": "BT-03",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 6,
+              "packName": "究极力量",
+              "packAlias": "BT-02",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 5,
+              "packName": "崭新进化",
+              "packAlias": "BT-01",
+              "type": 2
+            },
+            {
+              "categoryId": 3,
+              "categoryName": "构筑"
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100032,
+              "packName": "数码宝贝拯救队",
+              "packAlias": "ST-24",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100031,
+              "packName": "数码宝贝觉醒节拍",
+              "packAlias": "ST-23",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 348,
+              "packName": "金刚界曼荼罗",
+              "packAlias": "ST-22",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 272,
+              "packName": "希望英雄",
+              "packAlias": "ST-21",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 263,
+              "packName": "光之护盾",
+              "packAlias": "ST-20",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 194,
+              "packName": "童话舞蹈",
+              "packAlias": "ST-19",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 193,
+              "packName": "旋风守护者",
+              "packAlias": "ST-18",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 146,
+              "packName": "双重台风",
+              "packAlias": "ST-17",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 102,
+              "packName": "友情之钢狼",
+              "packAlias": "ST-16",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 101,
+              "packName": "勇气之战龙",
+              "packAlias": "ST-15",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 74,
+              "packName": "别西卜兽",
+              "packAlias": "ST-14",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 45,
+              "packName": "诸神领主兽",
+              "packAlias": "ST-13",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 44,
+              "packName": "杰斯兽",
+              "packAlias": "ST-12",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 34,
+              "packName": "特别入门套装",
+              "packAlias": "ST-11",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 32,
+              "packName": "异世界的军师",
+              "packAlias": "ST-10",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 31,
+              "packName": "究极的古代龙",
+              "packAlias": "ST-9",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 15,
+              "packName": "究极V龙兽",
+              "packAlias": "ST-8",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 14,
+              "packName": "公爵兽",
+              "packAlias": "ST-7",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 10,
+              "packName": "怨毒紫",
+              "packAlias": "ST-6",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 9,
+              "packName": "无限黑",
+              "packAlias": "ST-5",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 8,
+              "packName": "千兆绿",
+              "packAlias": "ST-4",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 4,
+              "packName": "天堂黄",
+              "packAlias": "ST-3",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 3,
+              "packName": "冰狱蓝",
+              "packAlias": "ST-2",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 2,
+              "packName": "盖亚红",
+              "packAlias": "ST-1",
+              "type": 2
+            },
+            {
+              "categoryId": 365,
+              "categoryName": "驯兽师对战包"
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100088,
+              "packName": "驯兽师对战包33",
+              "packAlias": "PR-TB33",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100082,
+              "packName": "驯兽师对战包32",
+              "packAlias": "PR-TB32",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100036,
+              "packName": "驯兽师对战包31",
+              "packAlias": "PR-TB31",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100004,
+              "packName": "驯兽师对战包30",
+              "packAlias": "PR-TB30",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 342,
+              "packName": "驯兽师对战包29",
+              "packAlias": "PR-TB29",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 323,
+              "packName": "驯兽师对战包28",
+              "packAlias": "PR-TB28",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 297,
+              "packName": "驯兽师对战包27",
+              "packAlias": "PR-TB27",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 305,
+              "packName": "驯兽师对战包26",
+              "packAlias": "PR-TB26",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 254,
+              "packName": "驯兽师对战包25",
+              "packAlias": "PR-TB25",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 253,
+              "packName": "驯兽师对战包24",
+              "packAlias": "PR-TB24",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 216,
+              "packName": "驯兽师对战包23",
+              "packAlias": "PR-TB23",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 209,
+              "packName": "驯兽师对战包22",
+              "packAlias": "PR-TB22",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 186,
+              "packName": "驯兽师对战包21",
+              "packAlias": "PR-TB21",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 184,
+              "packName": "驯兽师对战包20",
+              "packAlias": "PR-TB20",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 128,
+              "packName": "驯兽师对战包19",
+              "packAlias": "PR-TB19",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 119,
+              "packName": "驯兽师对战包18",
+              "packAlias": "PR-TB18",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 107,
+              "packName": "驯兽师对战包17",
+              "packAlias": "PR-TB17",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 87,
+              "packName": "驯兽师对战包16",
+              "packAlias": "PR-TB16",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 78,
+              "packName": "驯兽师对战包15",
+              "packAlias": "PR-TB15",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 70,
+              "packName": "驯兽师对战包14",
+              "packAlias": "PR-TB14",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 58,
+              "packName": "驯兽师对战包13",
+              "packAlias": "PR-TB13",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 52,
+              "packName": "驯兽师对战包12",
+              "packAlias": "PR-TB12",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 51,
+              "packName": "驯兽师对战包11",
+              "packAlias": "PR-TB11",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 39,
+              "packName": "驯兽师对战包10",
+              "packAlias": "PR-TB10",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 30,
+              "packName": "驯兽师对战包8",
+              "packAlias": "PR-TB8",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 35,
+              "packName": "驯兽师对战包9",
+              "packAlias": "PR-TB9",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 25,
+              "packName": "驯兽师对战包7",
+              "packAlias": "PR-TB7",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 23,
+              "packName": "驯兽师对战包6",
+              "packAlias": "PR-TB6",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 20,
+              "packName": "驯兽师对战包5",
+              "packAlias": "PR-TB5",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 19,
+              "packName": "驯兽师对战包4",
+              "packAlias": "PR-TB4",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 18,
+              "packName": "驯兽师对战包3",
+              "packAlias": "PR-TB3",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 17,
+              "packName": "驯兽师对战包2",
+              "packAlias": "PR-TB2",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 16,
+              "packName": "驯兽师对战包1",
+              "packAlias": "PR-TB1",
+              "type": 2
+            },
+            {
+              "categoryId": 2,
+              "categoryName": "PR"
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 1,
+              "packName": "PR 推广卡",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100102,
+              "packName": "进化杯2026·第4期",
+              "packAlias": "PR-EVOCUP2026-S4",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100079,
+              "packName": "进化杯2026·第3期",
+              "packAlias": "PR-EVOCUP2026-S3",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100073,
+              "packName": "究极杯2026 Season 2",
+              "packAlias": "PR-UL26-S2",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100071,
+              "packName": "进化杯2026·第2期",
+              "packAlias": "PR-EVOCUP2026-S2",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100077,
+              "packName": "BT-25 发售纪念赛",
+              "packAlias": "PR-RT-BT25",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100094,
+              "packName": "Welcome Tamer Pack Vol.2",
+              "packAlias": "PR-WTP2",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100089,
+              "packName": "最强Jump2026年11月号附录",
+              "packAlias": "PR-SJ202611",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100070,
+              "packName": "活动宣传包 Ver.2",
+              "packAlias": "PR-EPV2",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100074,
+              "packName": "世界锦标赛26-27 Season 2 大型赛事参加卡牌套装",
+              "packAlias": "WCS26",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100078,
+              "packName": "世界锦标赛26-27 Season 2 大型赛事上位卡牌套装",
+              "packAlias": "WCS26",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100076,
+              "packName": "世界锦标赛26-27 Season 2",
+              "packAlias": "WCS26",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100081,
+              "packName": "究极杯2026 Season 1",
+              "packAlias": "PR-UL26-S1",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100040,
+              "packName": "EVENT PACK Vol.1",
+              "packAlias": "PR-EPV1",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100023,
+              "packName": "世界锦标赛26-27 Season 1  大型赛事参加卡牌套装",
+              "packAlias": "WCS26",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100022,
+              "packName": "世界锦标赛26-27 Season 1  大型赛事上位卡牌套装",
+              "packAlias": "WCS26",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100021,
+              "packName": "世界锦标赛26-27 Season 1",
+              "packAlias": "WCS26",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100041,
+              "packName": "进化杯2026·第1期",
+              "packAlias": "PR-EVOCUP2026-S1",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100072,
+              "packName": "BT-24 发售纪念赛",
+              "packAlias": "PR-RT-BT24",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100015,
+              "packName": "2026 DASH PACK",
+              "packAlias": "PR-DP2026",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "categoryId": 339,
+              "categoryName": "进化杯2025",
+              "categoryAlias": "PR-EVOCUP2025",
+              "packName": "进化杯2025",
+              "type": 1
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "categoryId": 374,
+              "categoryName": "特殊规则战斗",
+              "categoryAlias": "PR-RB",
+              "packName": "特殊规则战斗",
+              "type": 1
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100080,
+              "packName": "究极杯2025 Season 3",
+              "packAlias": "PR-UL25-S3",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 346,
+              "packName": "数码宝贝物语 时空异客 教学卡组",
+              "packAlias": "PR-DSTSTD",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 344,
+              "packName": "数码宝贝物语 时空异客 宣传包",
+              "packAlias": "PR-DSTSPR",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100009,
+              "packName": "数码宝贝物语 时空异客 实体版特典",
+              "packAlias": "PR-DSTST",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 317,
+              "packName": "究极杯2025 Season 2",
+              "packAlias": "PR-UL25-S2",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 310,
+              "packName": "抽选活动特典",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 306,
+              "packName": "究极杯2025 Wave1",
+              "packAlias": "PR-UL25",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 303,
+              "packName": "Welcome Tamer Pack",
+              "packAlias": "PR-WTP",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 283,
+              "packName": "OVER THE X 升级包",
+              "packAlias": "PR-UP_BT20",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 265,
+              "packName": "WCS2023日本2次预选大赛",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 264,
+              "packName": "数码宝贝界放者 发布抽选活动",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 259,
+              "packName": "传说包EX08",
+              "packAlias": "PR-LEGENDPACKEX08",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 215,
+              "packName": "传说包2024",
+              "packAlias": "PR-LEGENDPACK2024",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "categoryId": 271,
+              "categoryName": "进化杯2024",
+              "categoryAlias": "PR-EVOCUP2024",
+              "packName": "进化杯2024",
+              "type": 1
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 195,
+              "packName": "升级包2024",
+              "packAlias": "PR-UP2024",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 185,
+              "packName": "数码兽界放者PR Ver.1",
+              "packAlias": "PR-DMLPRV1",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 154,
+              "packName": "数码兽大冒险02 THE BEGINNING 教学卡组",
+              "packAlias": "PR-DA02TBTD",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 143,
+              "packName": "数码兽大冒险02 THE BEGINGING宣传包",
+              "packAlias": "PR-DA02TBP",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 129,
+              "packName": "数码兽插画比赛2023推广包",
+              "packAlias": "PR-DIC2023",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 121,
+              "packName": "3周年纪念问卷包",
+              "packAlias": "PR-SURVEY2023",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 110,
+              "packName": "限定卡片套装2023",
+              "packAlias": "PR-LCS2023",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 106,
+              "packName": "DIGIMON CON 推广包",
+              "packAlias": "PR-DMC2023P",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 93,
+              "packName": "3周年纪念升级包",
+              "packAlias": "PR-UP2023",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 88,
+              "packName": "特别PR包2023 Ver1",
+              "packAlias": "PR-SP2023-1",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 77,
+              "packName": "数码兽绝境求生PR",
+              "packAlias": "PR-DSPR",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 69,
+              "packName": "特别PR包2022 Ver3.0",
+              "packAlias": "PR-SP2022-3",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 57,
+              "packName": "数码兽插画比赛PR",
+              "packAlias": "PR-IC",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 53,
+              "packName": "特别PR包2022 Ver2.0",
+              "packAlias": "PR-SP2022-2",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 41,
+              "packName": "限定卡片套装ONLINE",
+              "packAlias": "PR-LCSONLINE",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 40,
+              "packName": "升级包",
+              "packAlias": "PR-UP2022",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 42,
+              "packName": "特别PR包2022",
+              "packAlias": "PR-SP2022",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 38,
+              "packName": "特别PR包2021",
+              "packAlias": "PR-SP2021",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 22,
+              "packName": "1周年纪念大冒险包",
+              "packAlias": "PR-1ADAP",
+              "type": 2
+            },
+            {
+              "categoryId": 17,
+              "categoryName": "其他 & 周边"
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100038,
+              "packName": "世界驯兽师礼盒ver.2",
+              "packAlias": "PB-WTB2",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 144,
+              "packName": "官方周边",
+              "packAlias": "DGMS",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 214,
+              "packName": "数码宝贝日文原盒",
+              "packAlias": "DGMZ-JP",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 351,
+              "packName": "SPECIAL COLLECTION Ver.2",
+              "packAlias": "SPC02",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 350,
+              "packName": "豪华卡牌收藏 数码宝贝训练套装",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 349,
+              "packName": "卡垫&卡牌套装 机甲龙兽&恐蜂兽",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 332,
+              "packName": "豪华女主角套装 ver.2",
+              "packAlias": "PB-23",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 322,
+              "packName": "数码宝贝解放者调试员套装",
+              "packAlias": "PB-22",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 321,
+              "packName": "驯兽师进化盒 -数码宝贝崛起-",
+              "packAlias": "PB-21",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 320,
+              "packName": "SPECIAL COLLECTION Ver.1",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 285,
+              "packName": "奥米加兽卡册套装",
+              "packAlias": "PB-19",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 281,
+              "packName": "PREMIUM CARD COLLECTION 内存推进套装",
+              "packAlias": "PCC-MEMOBOOST24",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 280,
+              "packName": "驯兽师精选礼盒 锦标赛2024版",
+              "packAlias": "TSB-CS2024",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 261,
+              "packName": "数码宝贝动画系列25周年套装",
+              "packAlias": "PB-20",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 252,
+              "packName": "锦标赛2024 Cycle 2",
+              "packAlias": "CS2024-C2",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 239,
+              "packName": "官方卡盒套装2024",
+              "packAlias": "OCCS-2024",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 222,
+              "packName": "数码宝贝界放者D-STORAGE套装",
+              "packAlias": "DS24",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 221,
+              "packName": "纪念传奇收藏",
+              "packAlias": "MC-LEG",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 220,
+              "packName": "豪华女主角套装",
+              "packAlias": "PB-18",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 211,
+              "packName": "锦标赛2024 Cycle 1",
+              "packAlias": "CS2024-C1",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 191,
+              "packName": "数码兽大冒险2 THE BEGINNING 套装",
+              "packAlias": "PB-17",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 187,
+              "packName": "限定卡片套装2024",
+              "packAlias": "LM-03",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100097,
+              "packName": "DC-1大奖赛套装2023",
+              "packAlias": "DC1-GPS2023",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 155,
+              "packName": "限定卡包 死X兽",
+              "packAlias": "LM-02",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 210,
+              "packName": "锦标赛2023",
+              "packAlias": "CS2023",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 136,
+              "packName": "驯兽师精选盒-进化杯2022 ver.02",
+              "packAlias": "TSB-EC2022v2",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 132,
+              "packName": "驯兽师周边套装EX3",
+              "packAlias": "PB-16",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 130,
+              "packName": "官方卡盒套装2023",
+              "packAlias": "OCCS-2023",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 126,
+              "packName": "豪华卡册套装2023",
+              "packAlias": "PB-PBS2023",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 120,
+              "packName": "三周年纪念套装",
+              "packAlias": "PB-15",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 111,
+              "packName": "驯兽师周边套装EX2",
+              "packAlias": "PB-14",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100,
+              "packName": "纪念收藏 数码兽大冒险02",
+              "packAlias": "MC-DA02",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 99,
+              "packName": "特别战斗区域套装2023",
+              "packAlias": "SBAS2023",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 97,
+              "packName": "皮质卡盒卡牌套装",
+              "packAlias": "SP-01",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 98,
+              "packName": "皇家骑士卡册套装",
+              "packAlias": "PB-13",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 95,
+              "packName": "锦标赛2022",
+              "packAlias": "CS2022",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 86,
+              "packName": "驯兽师精选盒-DC-1大奖赛2022",
+              "packAlias": "TSB-DC1_2022",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 80,
+              "packName": "纪念收藏 25周年",
+              "packAlias": "MC-25th",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 83,
+              "packName": "数码兽最前线20周年 回忆套装",
+              "packAlias": "PB-12",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 72,
+              "packName": "驯兽师精选盒-进化杯2022",
+              "packAlias": "TSB-EC2022",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 71,
+              "packName": "驯兽师精选盒-超！驯兽师对战2022",
+              "packAlias": "TSB-STB2022",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 37,
+              "packName": "驯兽师进化盒2",
+              "packAlias": "PB-06",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 29,
+              "packName": "纪念收藏03",
+              "packAlias": "MC-3",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 28,
+              "packName": "纪念收藏02",
+              "packAlias": "MC-2",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 27,
+              "packName": "纪念收藏01",
+              "packAlias": "MC-1",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 13,
+              "packName": "PB-01 驯兽师进化盒",
+              "packAlias": "PB-01",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 330,
+              "packName": "世界驯兽师礼盒ver.1",
+              "packAlias": "PB-WTB1",
+              "type": 2
+            },
+            {
+              "game_key": "dgm",
+              "game_sub_key": "default",
+              "packId": 100059,
+              "packName": "驯兽师进化卡片套装 -NEXUS OF DIGIMON-",
+              "packAlias": "TCS-NOD",
+              "type": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gundam_jp",
+      "catalog_file": "category_tree_gundam_jp_v2.json",
+      "responses": [
+        {
+          "at": "2026-11-30T23:46:10.293Z",
+          "path": "https://m-static-src.jihuanshe.com/configs/category_tree/category_tree_gundam_jp_v2.json",
+          "mappings": [
+            {
+              "categoryId": 99999,
+              "categoryName": "近期更新"
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100072,
+              "packName": "星尘轨迹",
+              "packAlias": "GD06",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100147,
+              "packName": "新人类挑战赛 2026 MISSION5 优胜纪念品",
+              "packAlias": "NTC26-M5-W",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100146,
+              "packName": "新人类挑战赛 2026 MISSION5 上位入赏纪念品",
+              "packAlias": "NTC26-M5-T",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100145,
+              "packName": "新人类挑战赛 2026 MISSION5 参加纪念品",
+              "packAlias": "NTC26-M5-P",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100144,
+              "packName": "新弹限定战[GD06] 参加纪念品",
+              "packAlias": "PR-GD06",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100108,
+              "packName": "高级卡牌收藏02",
+              "packAlias": "PCC-02",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100102,
+              "packName": "BANDAI CARD GAMES Fest 26-27 到场纪念品",
+              "packAlias": "BCF26",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100100,
+              "packName": "官方桌垫＆卡牌套装 阿斯兰＆卡嘉莉",
+              "packAlias": "EVX11",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100076,
+              "packName": "寂静弹幕",
+              "packAlias": "ST13",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100075,
+              "packName": "狂怒猛攻",
+              "packAlias": "ST12",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100074,
+              "packName": "重域支配",
+              "packAlias": "ST14",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100073,
+              "packName": "水域突袭",
+              "packAlias": "ST11",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100110,
+              "packName": "ROGUE ORBIT 联动宣传卡",
+              "packAlias": "PR-RO",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100112,
+              "packName": "序列卡挑战 上位奖纪念品",
+              "packAlias": "SNPR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100111,
+              "packName": "序列号卡挑战 参加纪念品",
+              "packAlias": "SNPR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100109,
+              "packName": "WORLD CHAMPIONSHIPS 26-27 参加奖包 Vol.2",
+              "packAlias": "CS26-P2",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100103,
+              "packName": "序列卡挑战赛 优胜纪念品",
+              "packAlias": "SNPR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100071,
+              "packName": "官方卡垫&卡片套装 -机动战士高达00-",
+              "packAlias": "PM00",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100106,
+              "packName": "高达ACE 10月号附录卡",
+              "packAlias": "ACE",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100105,
+              "packName": "V Jump 10月特大号 附录卡",
+              "packAlias": "VJUMP",
+              "type": 2
+            },
+            {
+              "categoryId": 71,
+              "categoryName": "补充包"
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100072,
+              "packName": "星尘轨迹",
+              "packAlias": "GD06",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100020,
+              "packName": "Freedom Ascension",
+              "packAlias": "GD05",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100019,
+              "packName": "Eternal Nexus",
+              "packAlias": "EB01",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 80,
+              "packName": "Phantom Aria",
+              "packAlias": "GD04",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 79,
+              "packName": "Steel Requiem",
+              "packAlias": "GD03",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 75,
+              "packName": "Dual Impact",
+              "packAlias": "GD02",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 11,
+              "packName": "Newtype Rising",
+              "packAlias": "GD01",
+              "type": 2
+            },
+            {
+              "categoryId": 41,
+              "categoryName": "预组"
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100076,
+              "packName": "寂静弹幕",
+              "packAlias": "ST13",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100075,
+              "packName": "狂怒猛攻",
+              "packAlias": "ST12",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100074,
+              "packName": "重域支配",
+              "packAlias": "ST14",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100073,
+              "packName": "水域突袭",
+              "packAlias": "ST11",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100017,
+              "packName": "Generation Pulse",
+              "packAlias": "ST10",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "categoryId": 171,
+              "categoryName": "Destiny Ignition",
+              "categoryAlias": "ST09",
+              "packName": "Destiny Ignition",
+              "type": 1
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 77,
+              "packName": "Flash of Radiance",
+              "packAlias": "ST08",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 76,
+              "packName": "Celestial Drive",
+              "packAlias": "ST07",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 74,
+              "packName": "Clan Unity",
+              "packAlias": "ST06",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "categoryId": 104,
+              "categoryName": "Iron Bloom",
+              "categoryAlias": "ST05",
+              "packName": "Iron Bloom",
+              "type": 1
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "categoryId": 45,
+              "categoryName": "SEED Strike",
+              "categoryAlias": "ST04",
+              "packName": "SEED Strike",
+              "type": 1
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "categoryId": 44,
+              "categoryName": "Zeon's Rush",
+              "categoryAlias": "ST03",
+              "packName": "Zeon's Rush",
+              "type": 1
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "categoryId": 43,
+              "categoryName": "Wings of Advance",
+              "categoryAlias": "ST02",
+              "packName": "Wings of Advance",
+              "type": 1
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "categoryId": 42,
+              "categoryName": "Heroic Beginnings",
+              "categoryAlias": "ST01",
+              "packName": "Heroic Beginnings",
+              "type": 1
+            },
+            {
+              "categoryId": 99,
+              "categoryName": "周边&套装"
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100134,
+              "packName": "一周年纪念套装 PB03",
+              "packAlias": "PB03",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100108,
+              "packName": "高级卡牌收藏02",
+              "packAlias": "PCC-02",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100107,
+              "packName": "骰子收纳多功能卡盒",
+              "packAlias": "EVX09",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100100,
+              "packName": "官方桌垫＆卡牌套装 阿斯兰＆卡嘉莉",
+              "packAlias": "EVX11",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100081,
+              "packName": "官方周边",
+              "packAlias": "GDMZ",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100071,
+              "packName": "官方卡垫&卡片套装 -机动战士高达00-",
+              "packAlias": "PM00",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100063,
+              "packName": "豪华周边套装 -铁血的奥尔芬斯-",
+              "packAlias": "PB02",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100062,
+              "packName": "卡牌收纳盒&能量卡套装",
+              "packAlias": "EVX07",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100018,
+              "packName": "改造卡组盒Freedom Ascension",
+              "packAlias": "SC01",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100014,
+              "packName": "プレミアムカードコレクション01",
+              "packAlias": "EVX05",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 142,
+              "packName": "官方卡盒套装02",
+              "packAlias": "OC02",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 96,
+              "packName": "[EVX-01]官方周边套装01 FIRST COMBAT",
+              "packAlias": "ST05",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 84,
+              "packName": "豪华卡牌收藏 高达拼装板件套装 GQuuuuuuX",
+              "packAlias": "PC02A",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 83,
+              "packName": "豪华卡牌收藏 高达拼装板件套装 铁血的奥尔芬斯",
+              "packAlias": "PC01A",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 82,
+              "packName": "豪华周边套装 -新机动战记高达W-",
+              "packAlias": "PB01",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 50,
+              "packName": "官方卡盒套装 01",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 4,
+              "packName": "β版限定套装",
+              "packAlias": "GB",
+              "type": 2
+            },
+            {
+              "categoryId": 6,
+              "categoryName": "活动PR"
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100144,
+              "packName": "新弹限定战[GD06] 参加纪念品",
+              "packAlias": "PR-GD06",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100146,
+              "packName": "新人类挑战赛 2026 MISSION5 上位入赏纪念品",
+              "packAlias": "NTC26-M5-T",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100145,
+              "packName": "新人类挑战赛 2026 MISSION5 参加纪念品",
+              "packAlias": "NTC26-M5-P",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100147,
+              "packName": "新人类挑战赛 2026 MISSION5 优胜纪念品",
+              "packAlias": "NTC26-M5-W",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100129,
+              "packName": "GCG EXPO 2026 东京站 场外赛纪念品",
+              "packAlias": "EXPO26-TOKYO-SIDE",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100132,
+              "packName": "ST11～ST14 发售活动 团队战参加纪念品",
+              "packAlias": "ST11-14-TEAM",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100130,
+              "packName": "预组原样对战 ST11～ST14 参加纪念品",
+              "packAlias": "ST11-14-BATTLE",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100133,
+              "packName": "店铺对战2026 SEASON4 优胜者包06",
+              "packAlias": "SB26-S4-W",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100131,
+              "packName": "店铺对战2026 SEASON4 参加奖包06",
+              "packAlias": "SB26-S4-P",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100115,
+              "packName": "WCS 26-27 Season 2优胜纪念品",
+              "packAlias": "WCS26-S2",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100122,
+              "packName": "WCS 26-27 Season 2上位入赏纪念品",
+              "packAlias": "WCS26-S2",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100116,
+              "packName": "新人类挑战赛 2026 MISSION4 参加纪念品",
+              "packAlias": "NTC26-M4",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100125,
+              "packName": "新人类挑战赛 2026 MISSION4 优胜纪念品",
+              "packAlias": "NTC26-M4",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100117,
+              "packName": "新人类挑战赛 2026 MISSION4 上位入赏纪念品",
+              "packAlias": "NTC26-M4",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100069,
+              "packName": "新弹限定战[GD05] 参加纪念品",
+              "packAlias": "PR-GD05",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100123,
+              "packName": "新人类挑战赛 2026 MISSION2 参加纪念品",
+              "packAlias": "NTC26-M2",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100118,
+              "packName": "新人类挑战赛 2026 MISSION2 上位入赏纪念品",
+              "packAlias": "NTC26-M2",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100126,
+              "packName": "新人类挑战赛 2026 MISSION2 优胜纪念品",
+              "packAlias": "NTC26-M2",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100120,
+              "packName": "WCS 25-26 日本决赛 参加纪念品",
+              "packAlias": "WCS25-JF",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100124,
+              "packName": "WCS 25-26 日本决赛 优胜纪念品",
+              "packAlias": "WCS25-JF",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100119,
+              "packName": "WCS 25-26 日本决赛 亚军纪念品",
+              "packAlias": "WCS25-JF",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100121,
+              "packName": "WCS 25-26 日本决赛 季军纪念品",
+              "packAlias": "WCS25-JF",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100112,
+              "packName": "序列卡挑战 上位奖纪念品",
+              "packAlias": "SNPR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100111,
+              "packName": "序列号卡挑战 参加纪念品",
+              "packAlias": "SNPR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100110,
+              "packName": "ROGUE ORBIT 联动宣传卡",
+              "packAlias": "PR-RO",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100109,
+              "packName": "WORLD CHAMPIONSHIPS 26-27 参加奖包 Vol.2",
+              "packAlias": "CS26-P2",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100106,
+              "packName": "高达ACE 10月号附录卡",
+              "packAlias": "ACE",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100105,
+              "packName": "V Jump 10月特大号 附录卡",
+              "packAlias": "VJUMP",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100103,
+              "packName": "序列卡挑战赛 优胜纪念品",
+              "packAlias": "SNPR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100102,
+              "packName": "BANDAI CARD GAMES Fest 26-27 到场纪念品",
+              "packAlias": "BCF26",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100095,
+              "packName": "V Jump 8月特大号 附录卡",
+              "packAlias": "VJMP",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100094,
+              "packName": "高达ACE 8月号附录卡",
+              "packAlias": "GDACE",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100093,
+              "packName": "《高达卡牌游戏 1周年纪念档案》特别附录",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100092,
+              "packName": "高达卡牌游戏 开始吧活动！补充包",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100091,
+              "packName": "高达ACE 9月号 附录卡",
+              "packAlias": "GDACE",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100090,
+              "packName": "GCG EXPO 2026 in OSAKA 场外赛纪念品",
+              "packAlias": "EXPO26",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100080,
+              "packName": "店铺对战 参加奖包05",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100079,
+              "packName": "店铺对战 优胜者包05",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100065,
+              "packName": "【EB01/ST10】新弹对战",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100064,
+              "packName": "1周年能源卡包",
+              "packAlias": "1STRP",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100057,
+              "packName": "WCS 26-27 Season 1优胜纪念",
+              "packAlias": "PR-CS26",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100056,
+              "packName": "新人类挑战赛 2026 Mission 3 优胜纪念",
+              "packAlias": "PR-26M3",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100055,
+              "packName": "新人类挑战赛 2026 Mission 3 参加纪念",
+              "packAlias": "PR-26M3",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100054,
+              "packName": "新弹构筑战[GD04] 活动纪念",
+              "packAlias": "PR-GD04",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100048,
+              "packName": "万代卡牌游戏嘉年华 25-26 东京站《高达卡牌游戏》参与纪念品",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100047,
+              "packName": "《机动战士高达：闪光的哈萨维 柯西的魔女》入场者赠礼",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100046,
+              "packName": "WCS 25-26 GRAND FINAL 参加纪念",
+              "packAlias": "WCS25",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100045,
+              "packName": "店铺对战2026 SEASON2 优胜者包",
+              "packAlias": "SB26-S2W",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100044,
+              "packName": "店赛对战2026 SEASON2 参加者包",
+              "packAlias": "SB26-S2",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100043,
+              "packName": "「高达SEED系列」限定对战 参加纪念",
+              "packAlias": "PR-SEEDB",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100042,
+              "packName": "高达ACE 5月号 特典",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100041,
+              "packName": "WORLD CHAPIONSHIPS 26-27 店舗予選　優勝記念品",
+              "packAlias": "CS26-P1",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100040,
+              "packName": "WORLD CHAMPIONSHIPS 26-27 参赛包 Vol.1",
+              "packAlias": "CS26-P1",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100027,
+              "packName": "VJUMP 3月特大号 附送卡",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100026,
+              "packName": "ティーチングアプリDLでGETしよう！リソースカードプレゼントキャンペーンVol.2",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100025,
+              "packName": "新弹对战[ST07][ST08][GD03]",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100024,
+              "packName": "新人类挑战赛 2026 MISSION1 优胜纪念",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100023,
+              "packName": "新人类挑战赛 2026 MISSION1 上位奖励",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100022,
+              "packName": "スタートデッキそのままバトル！",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100016,
+              "packName": "新手交流会2026S1 参加纪念",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100015,
+              "packName": "新人类挑战赛 2026 MISSION1 参加纪念",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100013,
+              "packName": "新人类挑战赛2025 MISSION3 参加纪念",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100012,
+              "packName": "新人类挑战赛2025 MISSION3 上位奖励",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100011,
+              "packName": "ガンダムエース 1月号 附送",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100010,
+              "packName": "新人类挑战赛2025 MISSION3 优胜纪念",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100009,
+              "packName": "店赛2026S1 优胜者包03",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 100008,
+              "packName": "店赛2026S1 参赛者包03",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 137,
+              "packName": "『机动战士高达 铁血的奥尔芬斯 乌鲁兹·亨特 -小小挑战者的轨迹-』1周目来场纪念",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 122,
+              "packName": "新人类挑战赛 2025 MISSION2",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 121,
+              "packName": "补充包发售活动[GD02]",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 112,
+              "packName": "最多更换10张！新手卡组改造对战！",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 111,
+              "packName": "VJ 12月特大号 附送卡",
+              "packAlias": "VJMP",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 98,
+              "packName": "BANDAI CARD GAMES Fest　25-26 活动纪念商品",
+              "packAlias": "BCF25",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 97,
+              "packName": "SD高达G世代永恒 联名包",
+              "packAlias": "ST05",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 95,
+              "packName": "冠军赛优胜赏卡01",
+              "packAlias": "ST05",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 94,
+              "packName": "店铺对战2025 SEASON2 优胜者包",
+              "packAlias": "TPS2-WIN",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 93,
+              "packName": "店铺对战2025 SEASON2 参加者包",
+              "packAlias": "TPS2",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 92,
+              "packName": "新手交流会2025 SEASON2 参加纪念品",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 91,
+              "packName": "基本卡组发售活动[ST05]",
+              "packAlias": "ST05",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 90,
+              "packName": "冠军赛 参加赏包 01",
+              "packAlias": "CL01",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 89,
+              "packName": "冠军赛上位赏卡01",
+              "packAlias": "CL01-WIN",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 67,
+              "packName": "BANDAI CARD GAMES Fest 24-25 in Japan(FINAL)",
+              "packAlias": "BCF24",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 66,
+              "packName": "BANDAI CARD GAMES Fest 25-26 来场纪念品",
+              "packAlias": "BCF25",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 64,
+              "packName": "VJ 9月特大号 附送卡",
+              "packAlias": "VJMP",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 63,
+              "packName": "GUMDAM ACE 9月号 附送卡",
+              "packAlias": "GD01",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 62,
+              "packName": "店铺对战2025 SEASON1 专家商店限定参加纪念品",
+              "packAlias": "TPS1",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 61,
+              "packName": "『高达卡牌对战 起始指南』附送卡",
+              "packAlias": "GD01",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 59,
+              "packName": "GUNDAM NEXT FUTURE FINAL来场纪念品",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 58,
+              "packName": "新手交流会 2025 SEASON1参加纪念品",
+              "packAlias": "GD01",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 57,
+              "packName": "店铺对战优胜者包2025 Vol.1",
+              "packAlias": "TP01-WIN",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 56,
+              "packName": "店铺对战包2025 Vol.1",
+              "packAlias": "TP01",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 52,
+              "packName": "FIRST COMBAT 来场纪念品",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 51,
+              "packName": "THE GUNDAM BASE POP-UP WORLD TOUR 购入特典",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 48,
+              "packName": "试玩卡组体验会",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 47,
+              "packName": "店頭配布",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 46,
+              "packName": "β版交流会 6月",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 43,
+              "packName": "新人类挑战赛 MISSION1参加纪念品",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 42,
+              "packName": "新人类挑战赛 2025 MISSION1优胜纪念品",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 41,
+              "packName": "补充包发售活动[GD01] Link Unit套装",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 40,
+              "packName": "基本卡组发售活动[ST01-ST04] Link Unit套装",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 39,
+              "packName": "新人类挑战赛 2025 MISSION1上位入赏纪念品",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 18,
+              "packName": "活动PR",
+              "packAlias": "PR",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 17,
+              "packName": "GCG EXPO 到场纪念",
+              "packAlias": "EXPO",
+              "type": 2
+            },
+            {
+              "game_key": "gundam",
+              "game_sub_key": "jp",
+              "packId": 5,
+              "packName": "高达卡牌对战 β版先行体验会",
+              "packAlias": "GP",
+              "type": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

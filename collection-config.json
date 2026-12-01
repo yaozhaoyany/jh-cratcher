@@ -52,9 +52,46 @@
       "name": "数码宝贝 日文",
       "game_key": "dgm",
       "game_sub_key": "default",
-      "enabled": false,
-      "catalog_file": null,
-      "packs": []
+      "enabled": true,
+      "catalog_file": "category_tree_dgm_v2.json",
+      "packs": [
+        {
+          "number": "LM-07",
+          "name": "LM-07 限定卡包 另类骑士"
+        },
+        {
+          "number": "BT-24",
+          "name": "BT-24 时空异客"
+        },
+        {
+          "number": "EX-11",
+          "name": "EX-11 界放者的黎明"
+        },
+        {
+          "number": "AD-01",
+          "name": "AD-01 数码宝贝世代"
+        },
+        {
+          "number": "BT-25",
+          "name": "BT-25 双重革命"
+        },
+        {
+          "number": "EX-12",
+          "name": "EX-12 DIGITAL WORLD SHAMBALA"
+        },
+        {
+          "number": "BT-26",
+          "name": "BT-26 补充包 TIMELESS BONDS"
+        },
+        {
+          "number": "LM-08",
+          "name": "LM-08 限定卡包08 最终顶峰"
+        },
+        {
+          "number": "EX-13",
+          "name": "EX-13 额外补充包 CHIVALROUS XIII"
+        }
+      ]
     },
     {
       "id": "gundam_sc",
@@ -104,9 +141,45 @@
       "name": "高达GCG 日文",
       "game_key": "gundam",
       "game_sub_key": "jp",
-      "enabled": false,
-      "catalog_file": null,
-      "packs": []
+      "enabled": true,
+      "catalog_file": "category_tree_gundam_jp_v2.json",
+      "packs": [
+        {
+          "number": "GD01",
+          "packId": 11,
+          "name": "GD01 Newtype Rising"
+        },
+        {
+          "number": "GD02",
+          "packId": 75,
+          "name": "GD02 Dual Impact"
+        },
+        {
+          "number": "GD03",
+          "packId": 79,
+          "name": "GD03 Steel Requiem"
+        },
+        {
+          "number": "GD04",
+          "packId": 80,
+          "name": "GD04 Phantom Aria"
+        },
+        {
+          "number": "EB01",
+          "packId": 100019,
+          "name": "EB01 Eternal Nexus"
+        },
+        {
+          "number": "GD05",
+          "packId": 100020,
+          "name": "GD05 Freedom Ascension"
+        },
+        {
+          "number": "GD06",
+          "packId": 100072,
+          "name": "GD06 星尘轨迹"
+        }
+      ]
     },
     {
       "id": "ygo_sc",
@@ -145,9 +218,33 @@
       "name": "游戏王 日文",
       "game_key": "ygo",
       "game_sub_key": "ocg",
-      "enabled": false,
+      "enabled": true,
       "catalog_file": "category_tree_ocg_v2.json",
-      "packs": []
+      "packs": [
+        {
+          "number": "BLZD",
+          "packId": 4877,
+          "categoryId": 5693,
+          "name": "BLZD 炽热支配"
+        },
+        {
+          "number": "CORI",
+          "packId": 100051,
+          "categoryId": 5760,
+          "name": "CORI 混沌原初"
+        },
+        {
+          "number": "BETB",
+          "packId": 100130,
+          "categoryId": 5781,
+          "name": "BETB 勇无止尽"
+        },
+        {
+          "number": "IMPH",
+          "packId": 100172,
+          "name": "IMPH 不死凤凰"
+        }
+      ]
     },
     {
       "id": "ygo_tcg",
@@ -242,9 +339,25 @@
       "name": "航海王 日文",
       "game_key": "op",
       "game_sub_key": "default",
-      "enabled": false,
+      "enabled": true,
       "catalog_file": "category_tree_op_v2.json",
-      "packs": []
+      "packs": [
+        "OP-09",
+        "OP-10",
+        "EB-02",
+        "OP-11",
+        "PRB-02",
+        "OP-12",
+        "OP-13",
+        "EB-03",
+        "OP-14",
+        "EB-04",
+        "OP-15",
+        "OP-16",
+        "EB-05",
+        "OP-17",
+        "OP-18"
+      ]
     },
     {
       "id": "op_en",

@@ -1,0 +1,30 @@
+{
+  "source": "runs/category-observer-1796084007132.json",
+  "language": "ocg",
+  "packs": [
+    {
+      "number": "BLZD",
+      "categoryId": 5693,
+      "packId": 4877,
+      "name": "炽热支配"
+    },
+    {
+      "number": "CORI",
+      "categoryId": 5760,
+      "packId": 100051,
+      "name": "混沌原初"
+    },
+    {
+      "number": "BETB",
+      "categoryId": 5781,
+      "packId": 100130,
+      "name": "勇无止尽"
+    },
+    {
+      "number": "IMPH",
+      "categoryId": 5782,
+      "packId": 100172,
+      "name": "不死凤凰"
+    }
+  ]
+}

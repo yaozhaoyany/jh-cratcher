@@ -1,0 +1,15 @@
+{
+  "running": false,
+  "complete": false,
+  "packId": 186,
+  "game_key": "op",
+  "game_sub_key": "default",
+  "startedAt": "2026-12-01T00:01:36.775Z",
+  "pack": null,
+  "expected_total": null,
+  "pages": [],
+  "cards": [],
+  "card_ids": [],
+  "error": "Cloud request timeout; no automatic retry",
+  "finishedAt": "2026-12-01T00:02:06.791Z"
+}
