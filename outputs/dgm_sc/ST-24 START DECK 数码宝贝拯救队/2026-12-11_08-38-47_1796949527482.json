@@ -1,0 +1,308 @@
+{
+  "running": false,
+  "complete": true,
+  "packId": 100035,
+  "game_key": "dgm",
+  "game_sub_key": "sc",
+  "startedAt": "2026-12-11T00:38:47.485Z",
+  "pack": {
+    "id": 100035,
+    "name_cn": "START DECK 数码宝贝拯救队",
+    "name_origin": "START DECK 数码宝贝拯救队",
+    "number": "ST-24",
+    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/packs/images/20260323-161111-.jpg",
+    "grade": "2.0",
+    "released_at": "2026-05-16"
+  },
+  "expected_total": 23,
+  "pages": [
+    {
+      "page": 1,
+      "count": 15
+    },
+    {
+      "page": 2,
+      "count": 8
+    }
+  ],
+  "cards": [
+    {
+      "card_id": 500504,
+      "card_version_id": 502333,
+      "number": "STC-24-Y01",
+      "name": "数码宝贝拯救队(未拆封)",
+      "rarity": "原盒",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/202608085651e7b7c157c4df466908bda30553cd.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "40.00",
+      "avg_price": "40.05",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 3490,
+      "card_version_id": 501800,
+      "number": "LM-033",
+      "name": "石榴色·内存值推进！！",
+      "rarity": "P(特典)",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260505aebd462a898c8673c88b448902419dfc.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "1.00",
+      "avg_price": "2.36",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 3491,
+      "card_version_id": 501805,
+      "number": "LM-034",
+      "name": "紫藤色·内存值推进！！",
+      "rarity": "P(特典)",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/202605051f891a79ccfadafa199cb00672a78abd.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "1.00",
+      "avg_price": "2.50",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 3492,
+      "card_version_id": 501802,
+      "number": "LM-035",
+      "name": "琥珀色·内存值推进！！",
+      "rarity": "P(特典)",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/202605056f725ae8ec6058da6c67efd350fb16ab.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "1.00",
+      "avg_price": "2.12",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 3493,
+      "card_version_id": 501803,
+      "number": "LM-036",
+      "name": "翡翠色·内存值推进！！",
+      "rarity": "P(特典)",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260505a80a52a535b1ea738442c453fab915ef.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "2.25",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 3494,
+      "card_version_id": 501801,
+      "number": "LM-037",
+      "name": "墨褐色·内存值推进！！",
+      "rarity": "P(特典)",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260505c41a0a42ead067598305a32358d20c92.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "1.00",
+      "avg_price": "1.59",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 3495,
+      "card_version_id": 501804,
+      "number": "LM-038",
+      "name": "葡萄色·内存值推进！！",
+      "rarity": "P(特典)",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/202605053c17b5ff79bfefc4ea002a941952fc6d.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "1.53",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 500294,
+      "card_version_id": 501790,
+      "number": "ST24-01",
+      "name": "滚球兽",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260505349817c5ebbbd57d53be02d8b80f454f.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "0.53",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 500300,
+      "card_version_id": 501793,
+      "number": "ST24-02",
+      "name": "加奥兽",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260505aaf83a95d9288f10ea00a1c1281a56ff.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "0.50",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 500306,
+      "card_version_id": 501785,
+      "number": "ST24-03",
+      "name": "加奥加兽",
+      "rarity": "U",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260505131e25f1a9a131ef8849a57169deddd9.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "0.50",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 500305,
+      "card_version_id": 501789,
+      "number": "ST24-04",
+      "name": "亚古兽",
+      "rarity": "R(异画)",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/2026050561620067a427d1234d7967ea26dd8dde.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "430.00",
+      "avg_price": "486.63",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 500305,
+      "card_version_id": 501797,
+      "number": "ST24-04",
+      "name": "亚古兽",
+      "rarity": "R",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/2026050535d4407ff77554371efa5e33a60d8477.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "10.00",
+      "avg_price": "13.55",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 500296,
+      "card_version_id": 501787,
+      "number": "ST24-05",
+      "name": "大地暴龙兽",
+      "rarity": "U",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/202605053632a09a5a9b836672317b5ddcad007a.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "0.54",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 500303,
+      "card_version_id": 501796,
+      "number": "ST24-06",
+      "name": "跃升暴龙兽",
+      "rarity": "R",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/202605054e64bc9b9354b7bbebc1cf85b4e9ef05.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "0.59",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 500301,
+      "card_version_id": 501791,
+      "number": "ST24-07",
+      "name": "闪光暴龙兽",
+      "rarity": "SR",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260505bfc572d236f73eba799e112518717b68.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "1.00",
+      "avg_price": "3.58",
+      "price_observed_at": "2026-12-11T00:38:47.920Z"
+    },
+    {
+      "card_id": 500307,
+      "card_version_id": 501798,
+      "number": "ST24-08",
+      "name": "拉拉兽",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/202605059c644d50c11af7fe9c13f97fef99cb91.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "0.50",
+      "price_observed_at": "2026-12-11T00:38:49.360Z"
+    },
+    {
+      "card_id": 500297,
+      "card_version_id": 501784,
+      "number": "ST24-09",
+      "name": "向日葵兽",
+      "rarity": "U",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/2026050503a71c97a12a12d407639a96b4763806.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "0.53",
+      "price_observed_at": "2026-12-11T00:38:49.360Z"
+    },
+    {
+      "card_id": 500302,
+      "card_version_id": 501795,
+      "number": "ST24-10",
+      "name": "丁香兽",
+      "rarity": "U",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/202605052a08931a43c7eb162474942d3703d4a3.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "0.56",
+      "price_observed_at": "2026-12-11T00:38:49.360Z"
+    },
+    {
+      "card_id": 500298,
+      "card_version_id": 501792,
+      "number": "ST24-11",
+      "name": "蔷薇兽",
+      "rarity": "SR",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/2026050523627ee169bccdc5a24745b0ead8eaf4.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "2.72",
+      "price_observed_at": "2026-12-11T00:38:49.360Z"
+    },
+    {
+      "card_id": 500304,
+      "card_version_id": 501799,
+      "number": "ST24-12",
+      "name": "猎鹰兽",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260505ee2db4a9acccd4a4b35dadaa5e4b78c9.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "0.52",
+      "price_observed_at": "2026-12-11T00:38:49.360Z"
+    },
+    {
+      "card_id": 500295,
+      "card_version_id": 501786,
+      "number": "ST24-13",
+      "name": "大门大＆托马・H・诺尔修坦",
+      "rarity": "R",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260505c99d95991639168a939bd227ccca2be2.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "0.97",
+      "price_observed_at": "2026-12-11T00:38:49.360Z"
+    },
+    {
+      "card_id": 500299,
+      "card_version_id": 501794,
+      "number": "ST24-14",
+      "name": "藤枝淑乃＆郁人",
+      "rarity": "U",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/2026050529a1e513e3e80e16f4cc44076fba6b90.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "0.59",
+      "price_observed_at": "2026-12-11T00:38:49.360Z"
+    },
+    {
+      "card_id": 500293,
+      "card_version_id": 501788,
+      "number": "ST24-15",
+      "name": "数码之魂充入",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/2026050527436cb8562a49ad49c04913bd345ddf.png~tplv-2yt7131h9y-compress.jpeg?v=13",
+      "min_price": "0.50",
+      "avg_price": "0.93",
+      "price_observed_at": "2026-12-11T00:38:49.360Z"
+    }
+  ],
+  "card_ids": [
+    500504,
+    3490,
+    3491,
+    3492,
+    3493,
+    3494,
+    3495,
+    500294,
+    500300,
+    500306,
+    500305,
+    500296,
+    500303,
+    500301,
+    500307,
+    500297,
+    500302,
+    500298,
+    500304,
+    500295,
+    500299,
+    500293
+  ],
+  "finishedAt": "2026-12-11T00:38:49.360Z"
+}

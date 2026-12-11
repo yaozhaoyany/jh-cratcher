@@ -1,0 +1,417 @@
+{
+  "running": false,
+  "complete": true,
+  "packId": 20,
+  "game_key": "gundam",
+  "game_sub_key": "sc",
+  "startedAt": "2026-12-11T00:46:10.497Z",
+  "pack": {
+    "id": 20,
+    "name_cn": "军团联结",
+    "name_origin": "军团联结",
+    "number": "ST06",
+    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/packs/images/2026032416a40b2c5335f5d296a9421ded4ff1d7.jpg",
+    "grade": null,
+    "released_at": "2025-10-25"
+  },
+  "expected_total": 33,
+  "pages": [
+    {
+      "page": 1,
+      "count": 15
+    },
+    {
+      "page": 2,
+      "count": 15
+    },
+    {
+      "page": 3,
+      "count": 3
+    }
+  ],
+  "cards": [
+    {
+      "card_id": 451,
+      "card_version_id": 1427,
+      "number": "ST06-Y01",
+      "name": "军团联结(未拆封)",
+      "rarity": "原盒",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/202603246ad1ebfd504cb74315d51f88d02db83f.jpeg~tplv-2yt7131h9y-compress.image",
+      "min_price": "20.00",
+      "avg_price": "21.55",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 127,
+      "card_version_id": 1394,
+      "number": "ST03-013",
+      "name": "格斗战",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1394-cvx-20251017235554.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "0.50",
+      "avg_price": "2.97",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 127,
+      "card_version_id": 1395,
+      "number": "ST03-013",
+      "name": "格斗战",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1395-cvx-20251025100847.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "60.00",
+      "avg_price": "65.00",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 437,
+      "card_version_id": 1396,
+      "number": "ST06-001",
+      "name": "GQuuuuuuX（Ω精神感应启动时）",
+      "rarity": "LR",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1396-cvx-20251017235554.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "2.00",
+      "avg_price": "2.00",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 437,
+      "card_version_id": 1397,
+      "number": "ST06-001",
+      "name": "GQuuuuuuX（Ω精神感应启动时）",
+      "rarity": "LR+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1397-cvx-20251025100847.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "58.00",
+      "avg_price": "58.00",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 438,
+      "card_version_id": 1398,
+      "number": "ST06-002",
+      "name": "GQuuuuuuX（Ω精神感应启动时）",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1398-cvx-20251017235554.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "0.50",
+      "avg_price": "0.50",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 438,
+      "card_version_id": 1399,
+      "number": "ST06-002",
+      "name": "GQuuuuuuX（Ω精神感应启动时）",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1399-cvx-20251025100847.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "5.00",
+      "avg_price": "9.48",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 439,
+      "card_version_id": 1400,
+      "number": "ST06-003",
+      "name": "里克・大魔 盖亚机（GQ）",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1400-cvx-20251017235555.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "0.50",
+      "avg_price": "0.50",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 439,
+      "card_version_id": 1401,
+      "number": "ST06-003",
+      "name": "里克・大魔 盖亚机（GQ）",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1401-cvx-20251025100847.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "4.00",
+      "avg_price": "5.00",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 440,
+      "card_version_id": 1402,
+      "number": "ST06-004",
+      "name": "格鲁古古（GQ）",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1402-cvx-20251017235555.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "0.50",
+      "avg_price": "0.50",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 440,
+      "card_version_id": 1403,
+      "number": "ST06-004",
+      "name": "格鲁古古（GQ）",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1403-cvx-20251025100847.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "4.00",
+      "avg_price": "12.00",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 441,
+      "card_version_id": 1404,
+      "number": "ST06-005",
+      "name": "红色高达",
+      "rarity": "LR",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1404-cvx-20251017235555.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "1.00",
+      "avg_price": "2.90",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 441,
+      "card_version_id": 1405,
+      "number": "ST06-005",
+      "name": "红色高达",
+      "rarity": "LR+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1405-cvx-20251025100847.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "40.00",
+      "avg_price": "46.04",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 287,
+      "card_version_id": 1406,
+      "number": "ST06-006",
+      "name": "红色高达",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1406-cvx-20251017235555.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "0.50",
+      "avg_price": "0.50",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 287,
+      "card_version_id": 1407,
+      "number": "ST06-006",
+      "name": "红色高达",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1407-cvx-20251025100847.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "10.00",
+      "avg_price": "12.10",
+      "price_observed_at": "2026-12-11T00:46:10.945Z"
+    },
+    {
+      "card_id": 442,
+      "card_version_id": 1408,
+      "number": "ST06-007",
+      "name": "里克・大魔 奥尔迪加机（GQ）",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1408-cvx-20251017235555.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "0.50",
+      "avg_price": "0.50",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 442,
+      "card_version_id": 1409,
+      "number": "ST06-007",
+      "name": "里克・大魔 奥尔迪加机（GQ）",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1409-cvx-20251025100848.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "19.00",
+      "avg_price": "20.00",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 443,
+      "card_version_id": 1410,
+      "number": "ST06-008",
+      "name": "格鲁古古 菅井机（GQ）",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1410-cvx-20251017235555.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "0.50",
+      "avg_price": "0.50",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 443,
+      "card_version_id": 1411,
+      "number": "ST06-008",
+      "name": "格鲁古古 菅井机（GQ）",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1411-cvx-20251025100848.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "18.00",
+      "avg_price": "25.02",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 444,
+      "card_version_id": 1412,
+      "number": "ST06-009",
+      "name": "天手让叶（玛秋）",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1412-cvx-20251017235555.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "0.50",
+      "avg_price": "0.50",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 444,
+      "card_version_id": 1413,
+      "number": "ST06-009",
+      "name": "天手让叶（玛秋）",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1413-cvx-20251025100848.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "20.00",
+      "avg_price": "34.39",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 288,
+      "card_version_id": 1414,
+      "number": "ST06-010",
+      "name": "修司伊藤",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1414-cvx-20251017235555.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "0.50",
+      "avg_price": "0.50",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 288,
+      "card_version_id": 1415,
+      "number": "ST06-010",
+      "name": "修司伊藤",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1415-cvx-20251025100848.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "15.00",
+      "avg_price": "23.00",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 445,
+      "card_version_id": 1416,
+      "number": "ST06-011",
+      "name": "沉着锐敏的战术",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1416-cvx-20251017235555.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "0.50",
+      "avg_price": "0.30",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 445,
+      "card_version_id": 1417,
+      "number": "ST06-011",
+      "name": "沉着锐敏的战术",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1417-cvx-20251025100848.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "3.00",
+      "avg_price": "4.12",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 446,
+      "card_version_id": 1418,
+      "number": "ST06-012",
+      "name": "女高中生和搬运工",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1418-cvx-20251017235555.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "0.50",
+      "avg_price": "0.53",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 446,
+      "card_version_id": 1419,
+      "number": "ST06-012",
+      "name": "女高中生和搬运工",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1419-cvx-20251025100848.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "35.00",
+      "avg_price": "43.72",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 447,
+      "card_version_id": 1420,
+      "number": "ST06-013",
+      "name": "猛将联合",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1420-cvx-20251017235556.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "0.50",
+      "avg_price": "0.30",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 447,
+      "card_version_id": 1421,
+      "number": "ST06-013",
+      "name": "猛将联合",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1421-cvx-20251025100848.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "1.99",
+      "avg_price": "3.01",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 448,
+      "card_version_id": 1422,
+      "number": "ST06-014",
+      "name": "军团战",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1422-cvx-20251017235556.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "0.50",
+      "avg_price": "0.50",
+      "price_observed_at": "2026-12-11T00:46:12.428Z"
+    },
+    {
+      "card_id": 448,
+      "card_version_id": 1423,
+      "number": "ST06-014",
+      "name": "军团战",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1423-cvx-20251025100848.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "9.00",
+      "avg_price": "9.01",
+      "price_observed_at": "2026-12-11T00:46:13.867Z"
+    },
+    {
+      "card_id": 449,
+      "card_version_id": 1424,
+      "number": "ST06-015",
+      "name": "加涅邦有限公司",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1424-cvx-20251017235556.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "0.50",
+      "avg_price": "0.50",
+      "price_observed_at": "2026-12-11T00:46:13.867Z"
+    },
+    {
+      "card_id": 449,
+      "card_version_id": 1425,
+      "number": "ST06-015",
+      "name": "加涅邦有限公司",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1425-cvx-20251025100848.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "8.00",
+      "avg_price": "13.02",
+      "price_observed_at": "2026-12-11T00:46:13.867Z"
+    }
+  ],
+  "card_ids": [
+    451,
+    127,
+    437,
+    438,
+    439,
+    440,
+    441,
+    287,
+    442,
+    443,
+    444,
+    288,
+    445,
+    446,
+    447,
+    448,
+    449
+  ],
+  "finishedAt": "2026-12-11T00:46:13.867Z"
+}
