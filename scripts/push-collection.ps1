@@ -58,7 +58,14 @@ try {
     for ($attempt = 1; $attempt -le 3; $attempt++) {
         $status.attempt = $attempt
         Save-PushStatus
-        & $git push origin "$($status.commit):refs/heads/main"
+        $options = @()
+        if ($attempt -gt 1) {
+            $settings = Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Internet Settings' -ErrorAction SilentlyContinue
+            if ($settings.ProxyEnable -eq 1 -and $settings.ProxyServer -match '^127\.0\.0\.1:\d+$') {
+                $options = @('-c', "http.proxy=http://$($settings.ProxyServer)")
+            }
+        }
+        & $git @options push origin "$($status.commit):refs/heads/main"
         if ($LASTEXITCODE -eq 0) { break }
         if ($attempt -eq 3) { throw 'git push failed. Local commit retained.' }
         Start-Sleep -Seconds (5 * $attempt)
