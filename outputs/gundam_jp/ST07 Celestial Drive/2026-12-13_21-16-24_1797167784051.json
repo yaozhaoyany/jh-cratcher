@@ -1,0 +1,417 @@
+{
+  "running": false,
+  "complete": true,
+  "packId": 76,
+  "game_key": "gundam",
+  "game_sub_key": "jp",
+  "startedAt": "2026-12-13T13:16:24.057Z",
+  "pack": {
+    "id": 76,
+    "name_cn": "Celestial Drive",
+    "name_origin": "Celestial Drive",
+    "number": "ST07",
+    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/packs/images/20260112-152858-.jpg",
+    "grade": null,
+    "released_at": "2026-01-17"
+  },
+  "expected_total": 33,
+  "pages": [
+    {
+      "page": 1,
+      "count": 15
+    },
+    {
+      "page": 2,
+      "count": 15
+    },
+    {
+      "page": 3,
+      "count": 3
+    }
+  ],
+  "cards": [
+    {
+      "card_id": 500017,
+      "card_version_id": 500040,
+      "number": "ST07-JPY01",
+      "name": "Celestial Drive(未開封)",
+      "rarity": "原盒",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/20260112f22781452637029ec1504213008590c6.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": null,
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 284,
+      "card_version_id": 500442,
+      "number": "ST05-014",
+      "name": "致命一击",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST05-014_p2-C-2-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "5.00",
+      "avg_price": "5.00",
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 284,
+      "card_version_id": 500443,
+      "number": "ST05-014",
+      "name": "致命一击",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST05-014_p3-C+-3-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "35.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 500035,
+      "card_version_id": 500058,
+      "number": "ST07-001",
+      "name": "能天使高达",
+      "rarity": "LR",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-001-LR-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "13.00",
+      "avg_price": "10.00",
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 500035,
+      "card_version_id": 500444,
+      "number": "ST07-001",
+      "name": "能天使高达",
+      "rarity": "LR+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-001_p1-LR+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "330.00",
+      "avg_price": "220.00",
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 500036,
+      "card_version_id": 500059,
+      "number": "ST07-002",
+      "name": "能天使高达",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-002-C-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "1.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 500036,
+      "card_version_id": 500445,
+      "number": "ST07-002",
+      "name": "能天使高达",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-002_p1-C+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "25.00",
+      "avg_price": "45.00",
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 500037,
+      "card_version_id": 500060,
+      "number": "ST07-003",
+      "name": "德天使高达",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-003-C-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "1.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 500037,
+      "card_version_id": 500446,
+      "number": "ST07-003",
+      "name": "德天使高达",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-003_p1-C+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "5.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 500038,
+      "card_version_id": 500061,
+      "number": "ST07-004",
+      "name": "德天使高达",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-004-C-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": null,
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 500038,
+      "card_version_id": 500447,
+      "number": "ST07-004",
+      "name": "德天使高达",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-004_p1-C+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "35.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 500039,
+      "card_version_id": 500062,
+      "number": "ST07-005",
+      "name": "力天使高达",
+      "rarity": "LR",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-005-LR-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "16.00",
+      "avg_price": "10.00",
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 500039,
+      "card_version_id": 500448,
+      "number": "ST07-005",
+      "name": "力天使高达",
+      "rarity": "LR+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-005_p1-LR+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "260.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 500040,
+      "card_version_id": 500063,
+      "number": "ST07-006",
+      "name": "力天使高达",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-006-C-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "1.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 500040,
+      "card_version_id": 500449,
+      "number": "ST07-006",
+      "name": "力天使高达",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-006_p1-C+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "45.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:24.537Z"
+    },
+    {
+      "card_id": 500041,
+      "card_version_id": 500064,
+      "number": "ST07-007",
+      "name": "主天使高达",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-007-C-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": null,
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500041,
+      "card_version_id": 500450,
+      "number": "ST07-007",
+      "name": "主天使高达",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-007_p1-C+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": null,
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500042,
+      "card_version_id": 500065,
+      "number": "ST07-008",
+      "name": "主天使高达（飞行形态）",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-008-C-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "1.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500042,
+      "card_version_id": 500451,
+      "number": "ST07-008",
+      "name": "主天使高达（飞行形态）",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-008_p1-C+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "5.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500043,
+      "card_version_id": 500066,
+      "number": "ST07-009",
+      "name": "刹那·F·清英",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-009-C-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "3.00",
+      "avg_price": "2.00",
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500043,
+      "card_version_id": 500452,
+      "number": "ST07-009",
+      "name": "刹那·F·清英",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-009_p1-C+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "60.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500014,
+      "card_version_id": 500067,
+      "number": "ST07-010",
+      "name": "提耶利亚·厄德",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-010-C-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "2.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500014,
+      "card_version_id": 500453,
+      "number": "ST07-010",
+      "name": "提耶利亚·厄德",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-010_p1-C+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "15.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500044,
+      "card_version_id": 500068,
+      "number": "ST07-011",
+      "name": "洛克昂·史特拉托斯（尼尔）",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-011-C-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "5.00",
+      "avg_price": "5.00",
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500044,
+      "card_version_id": 500454,
+      "number": "ST07-011",
+      "name": "洛克昂·史特拉托斯（尼尔）",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-011_p1-C+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "50.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500045,
+      "card_version_id": 500069,
+      "number": "ST07-012",
+      "name": "阿雷路亚·帕普蒂兹姆",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-012-C-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "2.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500045,
+      "card_version_id": 500455,
+      "number": "ST07-012",
+      "name": "阿雷路亚·帕普蒂兹姆",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-012_p1-C+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "15.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500046,
+      "card_version_id": 500070,
+      "number": "ST07-013",
+      "name": "武力介入",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-013-C-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "5.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500046,
+      "card_version_id": 500456,
+      "number": "ST07-013",
+      "name": "武力介入",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-013_p1-C+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": null,
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500015,
+      "card_version_id": 500071,
+      "number": "ST07-014",
+      "name": "战术预报员",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-014-C-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "1.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:26.278Z"
+    },
+    {
+      "card_id": 500015,
+      "card_version_id": 500457,
+      "number": "ST07-014",
+      "name": "战术预报员",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-014_p1-C+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "15.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:28.226Z"
+    },
+    {
+      "card_id": 500047,
+      "card_version_id": 500072,
+      "number": "ST07-015",
+      "name": "托勒密号",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-015-C-0-JP-20260113.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "5.00",
+      "avg_price": "5.00",
+      "price_observed_at": "2026-12-13T13:16:28.226Z"
+    },
+    {
+      "card_id": 500047,
+      "card_version_id": 500458,
+      "number": "ST07-015",
+      "name": "托勒密号",
+      "rarity": "C+",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/ST07-015_p1-C+-1-JP-20260117.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "35.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:28.226Z"
+    }
+  ],
+  "card_ids": [
+    500017,
+    284,
+    500035,
+    500036,
+    500037,
+    500038,
+    500039,
+    500040,
+    500041,
+    500042,
+    500043,
+    500014,
+    500044,
+    500045,
+    500046,
+    500015,
+    500047
+  ],
+  "finishedAt": "2026-12-13T13:16:28.227Z"
+}

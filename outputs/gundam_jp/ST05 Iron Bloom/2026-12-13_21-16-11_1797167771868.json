@@ -1,0 +1,237 @@
+{
+  "running": false,
+  "complete": true,
+  "packId": 73,
+  "game_key": "gundam",
+  "game_sub_key": "jp",
+  "startedAt": "2026-12-13T13:16:11.874Z",
+  "pack": {
+    "id": 73,
+    "name_cn": "Iron Bloom",
+    "name_origin": "Iron Bloom",
+    "number": "ST05",
+    "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/packs/images/20260324ff480b37b9933417395d79a24e2e9e31.jpg",
+    "grade": null,
+    "released_at": "2025-09-27"
+  },
+  "expected_total": 17,
+  "pages": [
+    {
+      "page": 1,
+      "count": 15
+    },
+    {
+      "page": 2,
+      "count": 2
+    }
+  ],
+  "cards": [
+    {
+      "card_id": 312,
+      "card_version_id": 1064,
+      "number": "ST05-JPY01",
+      "name": "Iron Broom(未拆封)",
+      "rarity": "原盒",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/1064-20250928221627.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "60.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 106,
+      "card_version_id": 946,
+      "number": "ST01-014",
+      "name": "意外事变",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/946-cvx-20250925010514.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "3.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 271,
+      "card_version_id": 948,
+      "number": "ST05-001",
+      "name": "高达·巴巴托斯（第4形态）",
+      "rarity": "LR",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/948-cvx-20250925010514.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "20.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 272,
+      "card_version_id": 950,
+      "number": "ST05-002",
+      "name": "高达·巴巴托斯（第2形态）",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/950-cvx-20250925010514.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "5.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 273,
+      "card_version_id": 952,
+      "number": "ST05-003",
+      "name": "CGS机动工兵",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/952-cvx-20250925010514.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "2.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 274,
+      "card_version_id": 954,
+      "number": "ST05-004",
+      "name": "格雷兹改",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/954-cvx-20250925010514.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "3.00",
+      "avg_price": "3.00",
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 275,
+      "card_version_id": 956,
+      "number": "ST05-005",
+      "name": "高达·古辛 重锻型",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/956-cvx-20250925010514.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "4.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 276,
+      "card_version_id": 958,
+      "number": "ST05-006",
+      "name": "百炼",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/958-cvx-20250925010514.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "5.00",
+      "avg_price": "5.00",
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 277,
+      "card_version_id": 960,
+      "number": "ST05-007",
+      "name": "施瓦尔贝·格雷兹 (麦基利斯机)",
+      "rarity": "LR",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/960-cvx-20250925010514.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "6.80",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 278,
+      "card_version_id": 962,
+      "number": "ST05-008",
+      "name": "格雷兹（指挥官机）",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/962-cvx-20250925010514.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "5.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 279,
+      "card_version_id": 964,
+      "number": "ST05-009",
+      "name": "格雷兹",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/964-cvx-20250925010514.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "5.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 280,
+      "card_version_id": 966,
+      "number": "ST05-010",
+      "name": "三日月·奥古斯",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/966-cvx-20250925010515.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "5.00",
+      "avg_price": "5.00",
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 281,
+      "card_version_id": 968,
+      "number": "ST05-011",
+      "name": "昭弘·阿尔特兰",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/968-cvx-20250925010515.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "3.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 282,
+      "card_version_id": 970,
+      "number": "ST05-012",
+      "name": "麦基利斯·法里德",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/970-cvx-20250925010515.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "3.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 283,
+      "card_version_id": 972,
+      "number": "ST05-013",
+      "name": "铁与血",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/972-cvx-20250925010515.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "5.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:12.297Z"
+    },
+    {
+      "card_id": 284,
+      "card_version_id": 974,
+      "number": "ST05-014",
+      "name": "致命一击",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/974-cvx-20250925010515.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "10.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:14.246Z"
+    },
+    {
+      "card_id": 285,
+      "card_version_id": 976,
+      "number": "ST05-015",
+      "name": "渔火",
+      "rarity": "C",
+      "image_url": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/976-cvx-20250925010515.jpg~tplv-2yt7131h9y-compress.image",
+      "min_price": "5.00",
+      "avg_price": null,
+      "price_observed_at": "2026-12-13T13:16:14.246Z"
+    }
+  ],
+  "card_ids": [
+    312,
+    106,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285
+  ],
+  "finishedAt": "2026-12-13T13:16:14.246Z"
+}
