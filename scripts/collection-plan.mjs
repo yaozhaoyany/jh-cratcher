@@ -24,8 +24,11 @@ export function collectionPlan(config,tree,game,number,language='sc'){
  let requested=batch?config?.[game]:[number];
  if(!batch){
   const pinned=(config?.[game]||[]).filter(entry=>entry&&typeof entry==='object'&&entry.packId!==undefined&&normalizePack(entry.number)===normalizePack(number));
-  if(pinned.length>1)throw new Error(`Multiple configured pack IDs for ${game}/${number}; use the configured batch list`);
-  if(pinned.length===1)requested=pinned;
+  // A shared alias still selects the original ordinary pack when used alone.
+  const ordinary=pinned.filter(entry=>entry.parentNumber===undefined);
+  if(ordinary.length===1)requested=ordinary;
+  else if(pinned.length>1)throw new Error(`Multiple configured pack IDs for ${game}/${number}; use the configured batch list`);
+  else if(pinned.length===1)requested=pinned;
  }
  if(!Array.isArray(requested)||!requested.length)throw new Error(`No packs configured for ${game}; edit collection-packs.json`);
  const seenNames=new Set(),seenIds=new Set(),plan=[];
@@ -37,7 +40,7 @@ export function collectionPlan(config,tree,game,number,language='sc'){
   if(seenNames.has(key))continue;seenNames.add(key);
   // Resolve the entire plan before attaching; missing/ambiguous packs stop
   // immediately rather than silently skipping configured items.
-  const pack=resolvePack(tree,game,number,language,packId,typeof entry==='object'?entry.categoryId:undefined);
+  const pack=resolvePack(tree,game,number,language,packId,entry.categoryId,entry);
   if(!seenIds.has(Number(pack.packId))){plan.push({number:number.toUpperCase(),pack});seenIds.add(Number(pack.packId));}
  }
  return plan;

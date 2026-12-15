@@ -348,20 +348,78 @@
           "name": "BLZD 炽热支配"
         },
         {
+          "number": "BLZD(1304)",
+          "packId": 100006,
+          "categoryId": 5750,
+          "parentNumber": "BLZD",
+          "name": "BLZD(1304) 炽热支配 +1辅助包"
+        },
+        {
+          "number": "25BZ",
+          "packId": 100007,
+          "categoryId": 5750,
+          "parentNumber": "BLZD",
+          "name": "25BZ 炽热支配 补缀包"
+        },
+        {
           "number": "CORI",
           "packId": 100055,
           "categoryId": 5761,
           "name": "CORI 混沌原初"
         },
         {
+          "number": "CORI(1305)",
+          "packId": 100056,
+          "categoryId": 5761,
+          "parentNumber": "CORI",
+          "name": "CORI(1305) 混沌原初 +1扩张包"
+        },
+        {
+          "number": "26BZ",
+          "packId": 100057,
+          "categoryId": 5761,
+          "parentNumber": "CORI",
+          "name": "26BZ 混沌原初 补缀包"
+        },
+        {
           "number": "BETB",
           "packId": 100136,
+          "categoryId": 5778,
           "name": "BETB 勇无止尽"
+        },
+        {
+          "number": "BETB",
+          "packId": 100165,
+          "categoryId": 5778,
+          "parentNumber": "BETB",
+          "name": "BETB 勇无止尽 +1扩张包"
+        },
+        {
+          "number": "26BZ",
+          "packId": 100166,
+          "categoryId": 5778,
+          "parentNumber": "BETB",
+          "name": "26BZ 勇无止尽 补缀包"
         },
         {
           "number": "IMPH",
           "packId": 100216,
+          "categoryId": 5783,
           "name": "IMPH 不死凤凰"
+        },
+        {
+          "number": "IMPH",
+          "packId": 100217,
+          "categoryId": 5783,
+          "parentNumber": "IMPH",
+          "name": "IMPH 不死凤凰 +1扩张包"
+        },
+        {
+          "number": "26ZB",
+          "packId": 100218,
+          "categoryId": 5783,
+          "parentNumber": "IMPH",
+          "name": "26ZB 不死凤凰 补缀包"
         }
       ]
     },

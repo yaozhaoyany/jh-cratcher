@@ -14,7 +14,7 @@ export function inspectEntry(tree,category,entry){
  }
  const candidates=[...packs.values()],categories=[...references.values()];
  let status=pinnedId!==undefined?(packs.has(pinnedId)?'pinned':'pin_mismatch'):candidates.length>1?'ambiguous':candidates.length===1?'unique':categories.length?'category_only':'missing';
- if(entry?.categoryId!==undefined){try{resolvePack(tree,category.game_key,number,category.game_sub_key,pinnedId,entry.categoryId);status='pinned_child';}catch{status='pin_mismatch';}}
+ if(entry?.categoryId!==undefined){try{resolvePack(tree,category.game_key,number,category.game_sub_key,pinnedId,entry.categoryId,entry);status='pinned_child';}catch{status='pin_mismatch';}}
  return {number,...(pinnedId===undefined?{}:{pinnedId}),status,candidates,categories};
 }
 async function main(){

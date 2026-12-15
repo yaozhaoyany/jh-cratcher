@@ -5,6 +5,22 @@ import {parseArguments} from '../scripts/collector-lifecycle.mjs';
 const pack=(alias,id)=>({packAlias:alias,packId:id,type:2,game_key:'dgm',game_sub_key:'sc'});
 const tree=[{packList:[pack('BT-24',1),pack('EX-13',2)]}];
 
+test('child packs retain their own names and IDs when aliases overlap',()=>{
+ const catalog=[{packList:[{game_key:'ygo',game_sub_key:'sc',type:1,categoryId:5778,categoryAlias:'BETB(1306)',categoryName:'勇无止尽'}]}];
+ const config={ygo:[
+  {number:'BETB',categoryId:5778,packId:100136},
+  {number:'BETB',categoryId:5778,parentNumber:'BETB',packId:100165,name:'BETB 勇无止尽 +1扩张包'},
+  {number:'26BZ',categoryId:5778,parentNumber:'BETB',packId:100166,name:'26BZ 勇无止尽 补缀包'}
+ ]};
+ const batch=collectionPlan(config,catalog,'ygo','all');
+ assert.deepEqual(batch.map(({pack})=>[pack.packId,pack.packName,pack.verifyPackName]),[
+  [100136,'勇无止尽',true],[100165,'勇无止尽 +1扩张包',true],[100166,'勇无止尽 补缀包',true]
+ ]);
+ assert.deepEqual(collectionPlan(config,catalog,'ygo','BETB'),[batch[0]]);
+ config.ygo[2].name='26BZ 混沌原初 补缀包';
+ assert.throws(()=>collectionPlan(config,catalog,'ygo','all'),/parent category/);
+});
+
 test('mixed pack list honors pinned ID for batch and single-pack collection',()=>{
  const config={dgm:['BT-24',{number:'EX-13',packId:3}]};
  const catalog=[{packList:[...tree[0].packList,pack('EX-13',3)]}];

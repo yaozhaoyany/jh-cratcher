@@ -26,8 +26,9 @@ test('enabled games preserve order; disabled and empty games are excluded from a
 test('migrated configuration preserves packs and confirmed codes',async()=>{
  const c=JSON.parse(await readFile(new URL('../collection-config.json',import.meta.url),'utf8'));
  assert.equal(c.games.length,79);
- assert.deepEqual(c.games.find(g=>g.game_key==='dgm').packs.map(p=>typeof p==='string'?p:p.number),['BT-24','LM-07','EX-11','AD-01','BT-25','EX-12','BT-26','EX-13','LM-08']);
- assert.deepEqual(c.games.find(g=>g.game_key==='gundam').packs.map(p=>p.packId?{number:p.number,packId:p.packId}:p.number),['GD01','GD02',{number:'GD03',packId:140},'GD04','EB01','GD05','SLB01','GD06']);
+ // Check the original migrated entries while allowing new packs to be appended.
+ assert.deepEqual(c.games.find(g=>g.id==='dgm_sc').packs.slice(0,9).map(p=>typeof p==='string'?p:p.number),['BT-24','LM-07','EX-11','AD-01','BT-25','EX-12','BT-26','EX-13','LM-08']);
+ assert.deepEqual(c.games.find(g=>g.id==='gundam_sc').packs.slice(0,8).map(p=>p.packId?{number:p.number,packId:p.packId}:p.number),['GD01','GD02',{number:'GD03',packId:140},'GD04','EB01','GD05','SLB01','GD06']);
  assert.equal(c.games.find(g=>g.game_key==='dgm').game_sub_key,'sc');
  assert.equal(c.games.some(g=>['gdg','gcg','opcg'].includes(g.game_key)),false);
 });
