@@ -46,7 +46,8 @@ class CollectorTests(unittest.TestCase):
         original = read_json(ARCHIVE)
         self.assertTrue(result["complete"])
         self.assertEqual(result["mode"], "replay")
-        self.assertEqual(result["cards"], original["cards"])
+        # The original BT26 fixture predates the nullable image_url field.
+        self.assertEqual(result["cards"], [{"image_url": None, **row} for row in original["cards"]])
         self.assertEqual(result["card_ids"], original["card_ids"])
         self.assertEqual(len(result["cards"]), 136)
         self.assertEqual(len(result["card_ids"]), 104)

@@ -374,6 +374,13 @@ class ReplayTransport:
         cards, pages = archive.get("cards"), archive.get("pages")
         if archive.get("complete") is not True or not isinstance(cards, list) or not pages:
             raise CollectionError("FIXTURE", "Expected a completed archived collection")
+        if archive.get("schema_version") == 2:
+            if not all(isinstance(archive.get(key), list) for key in ("boxes", "others")):
+                raise CollectionError("FIXTURE", "Missing product arrays")
+            cards = cards + archive["boxes"] + archive["others"]
+            cards.sort(key=lambda item: item.get("source_index", -1))
+            if any(item.get("source_index") != i for i, item in enumerate(cards)):
+                raise CollectionError("FIXTURE", "Invalid product order")
         self.responses = {}
         offset = 0
         for index, page in enumerate(pages, 1):

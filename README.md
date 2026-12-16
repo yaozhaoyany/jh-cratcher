@@ -22,7 +22,21 @@ WMPF 桥接现已登记为本地项目依赖。每次采集前自动检查依赖
 
 ### 自动采集的商品分类
 
-新版自动采集在每条 `cards[]` 记录中增加三个字段。原始编号、稀有度、版本 ID 和价格保留，跨卡包去重由消费端处理。旧快照没有这些字段。
+自动采集快照 `schema_version: 2` 在同一个 JSON 文件中按商品大类分组。三个数组始终存在，没有对应商品时为 `[]`。每条记录只进入一个数组，保留原始编号、稀有度、版本 ID、价格和分类字段。
+
+| 数组 | 内容 |
+| --- | --- |
+| `cards` | 单卡，包括 TOKEN 和资源卡 |
+| `boxes` | 原箱、原盒、原包 |
+| `others` | 周边和待确认的商品 |
+
+完整快照满足 `cards.length + boxes.length + others.length === expected_total`。分页的 `count` 也包含全部商品。`card_ids` 仅列出单卡的去重 ID。每条记录的 `source_index` 是从 0 开始的原始顺序，合并后按该字段升序可还原分页。跨卡包去重由消费端处理。
+
+完整快照统一读取 `pack.id`，不再重复保存顶层 `packId`。采集失败时仍保留请求的 `packId` 便于排查。
+
+`summary.cards`、`summary.boxes`、`summary.others` 是三个数组的记录数。`summary.needs_review` 是待确认记录数。`summary.missing_min_price` 和 `summary.missing_avg_price` 分别统计全部商品中对应价格为 null 的记录，两者可能重叠，价格为零不计入缺失。采集过程中这些数字仅覆盖已完成的分页，更新商品前仍须检查 `complete === true`。
+
+旧快照未标注此版本，全部商品混合在 `cards` 中，部分旧记录也没有以下分类字段。
 
 | product_category | product_type | needs_review |
 | --- | --- | --- |

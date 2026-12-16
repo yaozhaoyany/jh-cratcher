@@ -38,9 +38,13 @@
   const utils = require('utils/util.js');
   const state = globalThis.__jhAutoRun = {
     running: true, complete: false, packId, game_key:gameKey, game_sub_key:gameSubKey, startedAt: new Date().toISOString(),
-    pack: null, expected_total: null, pages: [], cards: [], card_ids: []
+    schema_version: 2, pack: null, expected_total: null,
+    summary: {cards:0, boxes:0, others:0, needs_review:0, missing_min_price:0, missing_avg_price:0},
+    pages: [], cards: [], boxes: [], others: [], card_ids: []
   };
-  const versions = new Map();
+  const versions = new Set();
+  const cardIds = new Set();
+  const groups = {'单卡':state.cards, '箱盒包':state.boxes, '周边':state.others};
   globalThis.__jhAutoPromise = (async () => {
     try {
       let end = 1;
@@ -73,22 +77,34 @@
         else if (total!==state.expected_total || last!==end) throw new Error('Pagination changed during collection');
         if (!pagination.data.length && total) throw new Error('Unexpected empty page');
         const observedAt = new Date().toISOString();
-        for (const c of pagination.data) {
+        const records = pagination.data.map(c => {
           if (c.card_id==null || c.card_version_id==null) throw new Error('Missing card/version ID');
           if (versions.has(String(c.card_version_id))) throw new Error('Duplicate card version across pages');
-          versions.set(String(c.card_version_id),{
+          versions.add(String(c.card_version_id));
+          return {
+            source_index:versions.size-1,
             card_id:c.card_id,card_version_id:c.card_version_id,number:c.number,name:c.name_cn,rarity:c.rarity,
             ...classifyProduct(c),
             image_url:c.image_url ?? null,
             min_price:c.min_price ?? null,avg_price:c.avg_price ?? null,price_observed_at:observedAt
-          });
+          };
+        });
+        for (const record of records) {
+          groups[record.product_category].push(record);
+          if (record.product_category==='单卡') cardIds.add(record.card_id);
+          if (record.needs_review) state.summary.needs_review++;
+          if (record.min_price===null) state.summary.missing_min_price++;
+          if (record.avg_price===null) state.summary.missing_avg_price++;
         }
+        for (const key of ['cards','boxes','others']) state.summary[key]=state[key].length;
         state.pages.push({page,count:pagination.data.length});
-        state.cards=[...versions.values()];
-        state.card_ids=[...new Set(state.cards.map(c=>c.card_id))];
+        state.card_ids=[...cardIds];
         if (page < end) await new Promise(resolve=>setTimeout(resolve,1000));
       }
-      if (state.cards.length!==state.expected_total) throw new Error('Unique version count differs from total');
+      if (versions.size!==state.expected_total || state.cards.length+state.boxes.length+state.others.length!==versions.size)
+        throw new Error('Unique version count differs from total');
+      // Before the first response packId identifies a failed request. Completed snapshots use pack.id.
+      delete state.packId;
       state.complete=true;
     } catch (error) {
       state.error=String(error?.message || error).replace(/eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+/g,'[REDACTED]');

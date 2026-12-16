@@ -77,7 +77,7 @@ def main():
             temporary = output.with_suffix('.tmp')
             temporary.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding='utf-8')
             temporary.replace(output)
-            progress = (len(state['pages']), len(state['cards']))
+            progress = (len(state['pages']), sum(len(state[key]) for key in ('cards', 'boxes', 'others')))
             if progress != previous:
                 print(f'Pages: {progress[0]}, versions: {progress[1]}', flush=True)
                 previous = progress

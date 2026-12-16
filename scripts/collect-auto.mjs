@@ -216,7 +216,11 @@ try {
     while(Date.now()<finish){
       const state=JSON.parse(await evaluate('JSON.stringify(globalThis.__jhAutoRun)'));
       await save(state);
-      if(state.pages.length!==previous){console.log(`Pages: ${state.pages.length}; versions: ${state.cards.length}/${state.expected_total??'?'}`);previous=state.pages.length;}
+      if(state.pages.length!==previous){
+        const total=state.cards.length+state.boxes.length+state.others.length;
+        console.log(`Pages: ${state.pages.length}; versions: ${total}/${state.expected_total??'?'}`);
+        previous=state.pages.length;
+      }
       if(!state.running){if(!state.complete)throw new Error(state.error||'Incomplete');console.log('Output: '+output);console.log('JSON encoding: UTF-8. In Windows PowerShell use Get-Content -Encoding UTF8.');break;}
       await delay(2000);
     }

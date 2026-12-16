@@ -13,7 +13,8 @@ def main():
     snapshot = json.loads(args.data.read_text(encoding='utf-8-sig'))
     if not snapshot.get('complete'):
         parser.error('Snapshot is incomplete')
-    cards = [c for c in snapshot['cards'] if c['card_id'] == args.card_id
+    cards = [c for group in ('cards', 'boxes', 'others') for c in snapshot.get(group, [])
+             if c['card_id'] == args.card_id
              and (args.version_id is None or c['card_version_id'] == args.version_id)]
     print(json.dumps({'card_id': args.card_id, 'pack': snapshot['pack'],
                       'price_fields': {'min_price': '最低价', 'avg_price': '集换价'},
