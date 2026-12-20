@@ -1,0 +1,239 @@
+{
+  "phase": "complete",
+  "complete": true,
+  "orders": [
+    {
+      "order_id": 25118018,
+      "order_uuid": "202612201123497901",
+      "order_name": "GQuuuuuuX（Ω精神感应启动时）x2 吉姆加农Ⅱx1",
+      "status": "cancel",
+      "created_at": "2026-12-20 11:23:49",
+      "total_price": 29,
+      "return_goods_status": 0,
+      "order_type": "single_card",
+      "status_text": "订单已取消",
+      "product_price": "19.00",
+      "shipping_price": "10.00",
+      "handling_fee": 1.17,
+      "actual_total_price": 27.83,
+      "product_quantity": 3,
+      "items": [
+        {
+          "price": "6.00",
+          "quantity": 2,
+          "card_name_cn": "GQuuuuuuX（Ω精神感应启动时）",
+          "product_language": "简",
+          "card_version_number": "GD06-006",
+          "card_version_rarity": "R",
+          "card_version_image": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/20261016230218e2d1734836aacb72b5ab490ba5.jpg~tplv-2yt7131h9y-compress.image",
+          "product_game_key": "gundam",
+          "product_game_sub_key": "sc",
+          "product_condition": 1
+        },
+        {
+          "price": "7.00",
+          "quantity": 1,
+          "card_name_cn": "吉姆加农Ⅱ",
+          "product_language": "简",
+          "card_version_number": "GD06-010",
+          "card_version_rarity": "U",
+          "card_version_image": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/202610160eb5755000ffa479d61a480ed8bd8abb.jpg~tplv-2yt7131h9y-compress.image",
+          "product_game_key": "gundam",
+          "product_game_sub_key": "sc",
+          "product_condition": 1
+        }
+      ]
+    },
+    {
+      "order_id": 25118012,
+      "order_uuid": "202612201123304116",
+      "order_name": "GQuuuuuuX（Ω精神感应启动时）x2 吉姆加农Ⅱx3 狐狸兽x1 天狐兽x1 雪华兽x3 查普兽x1",
+      "status": "cancel",
+      "created_at": "2026-12-20 11:23:30",
+      "total_price": 67,
+      "return_goods_status": 0,
+      "order_type": "single_card",
+      "status_text": "订单已取消",
+      "product_price": "57.00",
+      "shipping_price": "10.00",
+      "handling_fee": 3.11,
+      "actual_total_price": 63.89,
+      "product_quantity": 11,
+      "items": [
+        {
+          "price": "6.00",
+          "quantity": 2,
+          "card_name_cn": "GQuuuuuuX（Ω精神感应启动时）",
+          "product_language": "简",
+          "card_version_number": "GD06-006",
+          "card_version_rarity": "R",
+          "card_version_image": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/20261016230218e2d1734836aacb72b5ab490ba5.jpg~tplv-2yt7131h9y-compress.image",
+          "product_game_key": "gundam",
+          "product_game_sub_key": "sc",
+          "product_condition": 1
+        },
+        {
+          "price": "7.00",
+          "quantity": 3,
+          "card_name_cn": "吉姆加农Ⅱ",
+          "product_language": "简",
+          "card_version_number": "GD06-010",
+          "card_version_rarity": "U",
+          "card_version_image": "https://jihuanshe-r2-imagex.jihuanshe.com/gundam/card_versions/next/202610160eb5755000ffa479d61a480ed8bd8abb.jpg~tplv-2yt7131h9y-compress.image",
+          "product_game_key": "gundam",
+          "product_game_sub_key": "sc",
+          "product_condition": 1
+        },
+        {
+          "price": "3.00",
+          "quantity": 1,
+          "card_name_cn": "狐狸兽",
+          "product_language": "简",
+          "card_version_number": "BD02-02 (ST-26)",
+          "card_version_rarity": "R",
+          "card_version_image": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20261130a509e909910df69fc77190d22b0d09db.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+          "product_game_key": "dgm",
+          "product_game_sub_key": "sc",
+          "product_condition": 1
+        },
+        {
+          "price": "5.00",
+          "quantity": 1,
+          "card_name_cn": "天狐兽",
+          "product_language": "简",
+          "card_version_number": "BD02-03 (ST-26)",
+          "card_version_rarity": "C",
+          "card_version_image": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20261130cfd90f41ea893671563478e8b3159985.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+          "product_game_key": "dgm",
+          "product_game_sub_key": "sc",
+          "product_condition": 1
+        },
+        {
+          "price": "4.00",
+          "quantity": 3,
+          "card_name_cn": "雪华兽",
+          "product_language": "简",
+          "card_version_number": "BD02-04 (ST-26)",
+          "card_version_rarity": "U",
+          "card_version_image": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/2026113059f75df8ee7363e0f2f5d51db49df562.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+          "product_game_key": "dgm",
+          "product_game_sub_key": "sc",
+          "product_condition": 1
+        },
+        {
+          "price": "4.00",
+          "quantity": 1,
+          "card_name_cn": "查普兽",
+          "product_language": "简",
+          "card_version_number": "BT27-002 (BT-27)",
+          "card_version_rarity": "C",
+          "card_version_image": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20261130121bc72950b1b0f19e32c60f075927e8.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+          "product_game_key": "dgm",
+          "product_game_sub_key": "sc",
+          "product_condition": 1
+        }
+      ]
+    },
+    {
+      "order_id": 25118005,
+      "order_uuid": "202612201122582244",
+      "order_name": "天狐兽x2 重机动数码宝贝的进击！！x1 王龙兽x4 城之崎有纱x2 阿尔法兽：王龙剑x1",
+      "status": "cancel",
+      "created_at": "2026-12-20 11:22:58",
+      "total_price": 706,
+      "return_goods_status": 0,
+      "order_type": "single_card",
+      "status_text": "订单已取消",
+      "product_price": "696.00",
+      "shipping_price": "10.00",
+      "handling_fee": 22.18,
+      "actual_total_price": 683.82,
+      "product_quantity": 10,
+      "items": [
+        {
+          "price": "5.00",
+          "quantity": 2,
+          "card_name_cn": "天狐兽",
+          "product_language": "简",
+          "card_version_number": "BD02-03 (ST-26)",
+          "card_version_rarity": "C",
+          "card_version_image": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20261130cfd90f41ea893671563478e8b3159985.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+          "product_game_key": "dgm",
+          "product_game_sub_key": "sc",
+          "product_condition": 1
+        },
+        {
+          "price": "6.00",
+          "quantity": 1,
+          "card_name_cn": "重机动数码宝贝的进击！！",
+          "product_language": "简",
+          "card_version_number": "BT9-102 (LM-08)",
+          "card_version_rarity": "C(LM)",
+          "card_version_image": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/2026090352cd01058b96e2744ed99383de59bcb0.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+          "product_game_key": "dgm",
+          "product_game_sub_key": "sc",
+          "product_condition": 1
+        },
+        {
+          "price": "50.00",
+          "quantity": 4,
+          "card_name_cn": "王龙兽",
+          "product_language": "简",
+          "card_version_number": "BT20-018 (LM-08)",
+          "card_version_rarity": "R(LM)",
+          "card_version_image": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/202609039229102b2bb06b3dd713f229feba8f6b.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+          "product_game_key": "dgm",
+          "product_game_sub_key": "sc",
+          "product_condition": 1
+        },
+        {
+          "price": "20.00",
+          "quantity": 2,
+          "card_name_cn": "城之崎有纱",
+          "product_language": "简",
+          "card_version_number": "BT22-088 (LM-08)",
+          "card_version_rarity": "R(异画)",
+          "card_version_image": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20260903c46d68af43f917c8110c75195c628947.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+          "product_game_key": "dgm",
+          "product_game_sub_key": "sc",
+          "product_condition": 1
+        },
+        {
+          "price": "440.00",
+          "quantity": 1,
+          "card_name_cn": "阿尔法兽：王龙剑",
+          "product_language": "简",
+          "card_version_number": "BT27-103 (BT-27)",
+          "card_version_rarity": "SEC(异画)",
+          "card_version_image": "https://jihuanshe-r2-imagex.jihuanshe.com/dgm/card_versions/next/20261130d3d2d165055565697bbc21d0339229fa.jpg~tplv-2yt7131h9y-compress.jpeg?v=13",
+          "product_game_key": "dgm",
+          "product_game_sub_key": "sc",
+          "product_condition": 1
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "count": 3,
+      "last_page": 1
+    }
+  ],
+  "started_at": "2026-12-20T05:16:23.451Z",
+  "expected_total": 3,
+  "finished_at": "2026-12-20T05:17:13.049Z",
+  "exported_at": "2026-12-20T05:17:39.557Z",
+  "scope": "all statuses visible in the logged-in seller order list",
+  "omitted_fields": [
+    "buyer identity",
+    "recipient name",
+    "phone",
+    "shipping address",
+    "credentials"
+  ],
+  "validation": {
+    "order_count_matches_total": true,
+    "item_quantity_and_amounts_match": true
+  }
+}

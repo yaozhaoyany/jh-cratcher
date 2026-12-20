@@ -15,7 +15,7 @@ import {parseArguments,acquireLock} from './collector-lifecycle.mjs';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 let options;
 try{options=parseArguments(process.argv.slice(2));}catch(error){console.error(error.message);process.exit(2);}
-const {game,number,keepAlive,observe=false}=options;
+const {game,number,keepAlive,observe=false,observeOrders=false}=options;
 const startedAt=new Date();
 let output;
 async function prepareOutput(gameKey,packNumber,packName){
@@ -180,9 +180,9 @@ try {
   await command('Debugger.enable');
   await command('Debugger.setBreakpointsActive',{active:false});active=true;
   if(observe){
-    const observerCode=await readFile(resolve(root,'scripts/devtools/09-observe-categories.js'),'utf8');
-    const logPath=resolve(runs,`category-observer-${startedAt.getTime()}.json`),events=[];
-    console.log('Category observer active. Switch categories manually in Jihuanshe; Ctrl+C stops.');
+    const observerCode=await readFile(resolve(root,observeOrders?'scripts/devtools/10-observe-orders.js':'scripts/devtools/09-observe-categories.js'),'utf8');
+    const logPath=resolve(runs,`${observeOrders?"order-observer":"category-observer"}-${startedAt.getTime()}.json`),events=[];
+    console.log(observeOrders?'Order observer active. Open My sold orders, then an order detail; Ctrl+C stops.':'Category observer active. Switch categories manually in Jihuanshe; Ctrl+C stops.');
     console.log('Category log: '+logPath);
     while(!engineError){
       if(miniappConnected){
@@ -192,6 +192,16 @@ try {
           try{
             const valid=await evaluate('typeof wx!=="undefined" && typeof getApp==="function" && typeof require==="function" && require("config.js").appid==="wx64479c83c7630409"');
             if(!valid)continue;
+      if(observeOrders){
+        try{
+          const control=JSON.parse(await readFile(resolve(runs,'order-control.json'),'utf8'));
+          if(control.id&&typeof control.expression==='string'&&control.id!==globalThis.__lastOrderControlId){
+            globalThis.__lastOrderControlId=control.id;
+            try{await writeJsonAtomic(resolve(runs,'order-control-result.json'),{id:control.id,value:await evaluate(control.expression)});}
+            catch(error){await writeJsonAtomic(resolve(runs,'order-control-result.json'),{id:control.id,error:error.message});}
+          }
+        }catch(error){if(error.code!=='ENOENT')throw error;}
+      }
             await evaluate(observerCode);
             const batch=await evaluate('globalThis.__jhCategoryObserver.drain()');
             for(const event of batch||[]){events.push(event);console.log(`Category log: ${event.kind} ${event.path||''}; mappings: ${event.mappings?.length||0}`);}
