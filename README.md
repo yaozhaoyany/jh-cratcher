@@ -29,6 +29,19 @@
 
 旧快照把所有商品放在 `cards`。仍按 `cards.length` 校验总数的 gjp-updater 版本无法直接导入含箱盒包或周边的新版快照。
 
+## 卖家订单
+
+在微信已登录的 Windows 会话中运行 `node scripts/run-order-export.mjs`。程序读取卖家订单列表和详情，按下单时间筛选，写入 `outputs/orders/daily/`。当前区间固定为北京时间前一天 14:05（含）到执行当天 14:05（不含）。提前运行时，截止时间前仍可能出现新订单。
+
+核对 JSON 的 `complete`、`window` 和 `orders`。`source_total` 是筛选前总数。快照包含订单号和金额，且 `outputs/` 会参与仓库同步。调试记录见[卖家订单调试](docs/卖家订单调试.md)。
+
+将 `gjp-updater` 放在本仓库旁边后，可用以下兼容入口预览最新日报的商品匹配结果。默认只读，预览保存在 `gjp-updater/outputs/order-previews/`。
+
+```powershell
+$daily = Get-ChildItem .\outputs\orders\daily\*.json | Sort-Object Name -Descending | Select-Object -First 1
+.\import-orders.ps1 $daily.FullName
+```
+
 ## 按需查阅
 
 - [采集参考](docs/采集参考.md) 包含快照字段、商品分类、重名处理、目录发现、品类观察和历史验证。
