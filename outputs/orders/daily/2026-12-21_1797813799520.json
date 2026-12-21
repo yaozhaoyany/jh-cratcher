@@ -1,0 +1,25 @@
+{
+  "phase": "complete",
+  "complete": true,
+  "orders": [],
+  "pages": [
+    {
+      "page": 1,
+      "count": 3,
+      "last_page": 1
+    }
+  ],
+  "started_at": "2026-12-21T00:43:12.084Z",
+  "expected_total": 0,
+  "finished_at": "2026-12-21T00:43:17.852Z",
+  "scope": "daily by created_at",
+  "source_total": 3,
+  "window": {
+    "start": "2026-12-20T06:05:00.000Z",
+    "end": "2026-12-21T06:05:00.000Z",
+    "timezone": "Asia/Shanghai",
+    "start_inclusive": true,
+    "end_inclusive": false
+  },
+  "exported_at": "2026-12-21T00:43:19.519Z"
+}
